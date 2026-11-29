@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:46:55.879815+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "id": "jobicy_147495",
+      "title": "Applied Data Scientist / Machine Learning Engineer (Decision Intelligence)",
+      "company": "WorkWave",
+      "score": 62,
+      "reason": "应用数据科学家/ML工程师强调端到端ML产品化，与候选人模型交付经验较契合，但地点限美国且偏决策智能。",
+      "url": "https://jobicy.com/jobs/147495-applied-data-scientist-machine-learning-engineer-decision-intelligence",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-11-29T03:01:20+00:00",
+      "description": "📍 USA\nWe are looking for a product-minded Applied Data Scientist or Machine Learning Engineer to help build, ship, and scale ML-powered products that directly improve how our customers make decisions, operate their businesses, and serve their own users. This is not a research-only role, nor is it a service-oriented internal analytics position. We want someone who has taken machine learning from problem definition through experimentation, production deployment, measurement, iteration, and long-term ownership. You understand that great models are not just accurate in notebooks—they are usable, explainable, measurable, scalable, and valuable inside a real product. Whether your background leans heavily toward Data Engineering/ML Ops or Applied Data Science, you have a strong bias toward shipping and an interest in bridging both worlds to bring AI to life. WHAT YOU'LL DO: Engineering & AI Enablement End-to-End ML Ownership: Drive the development of machine learning capabilities (forecasting, recommendation, ranking, optimization, or decision intelligence) powering customer-facing SaaS products. Pipeline & Model Development: Design reliable data and feature pipelines alongside models from discovery through experimentation, validation, deployment, and monitoring. Product Integration: Partner with Product Managers and Software Engineers to embed ML directly into product workflows, user experiences, and decision-making tools. Pragmatic Prototyping: Move quickly from prototype to production while balancing accuracy, interpretability, latency, maintainability, and business impact. Ecosystem Ownership & Strategy Evaluation & Experimentation: Define offline and online evaluation strategies, including model quality, drift, and reliability. Design A/B tests and causal measurement frameworks…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
+      "title": "Twilio: Machine Learning Engineer 2",
+      "company": "Twilio",
+      "score": 62,
+      "reason": "对话记忆/检索管道与RAG、LLM工程高度相关，远程友好，层级适中，较匹配。",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-11-29T06:02:10+00:00",
+      "description": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer, Customer Memory. About the job This position is needed to build and scale the pipelines that turn raw conversation data into structured, searchable customer memory, and the evaluation systems that keep that memory accurate as the product evolves. You'll join the Conversation Memory team, which builds the memory layer behind Twilio's Conversational AI platform: the systems that extract what matters from millions of conversations, resolve it to the right customer, and retrieve it in milliseconds when an agent needs it. Memory that is wrong, stale, or crossed between customers is worse than no memory at all, so quality measurement is a first-class part of the work. Responsibilities In this role, you’ll: B…"
+    }
+  ]
+}
