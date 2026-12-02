@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T21:49:56.884952+00:00",
+  "count": 12,
+  "jobs": [
+    {
+      "id": "hn_50722965",
+      "title": "Sluicebox | Senior AI Product Engineer | REMOTE (US) | Full-time | https://sluicebox.ai Sluicebox builds AI systems that",
+      "company": "",
+      "score": 82,
+      "reason": "高级AI产品工程师岗，LLM/Agent管线与评估、Python/AWS高度重合，明确远程，仅限美国时区略有约束。",
+      "url": "https://news.ycombinator.com/item?id=50722965",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-01T23:58:19+00:00",
+      "description": "Sluicebox | Senior AI Product Engineer | REMOTE (US) | Full-time | https://sluicebox.ai Sluicebox builds AI systems that help manufacturers measure and cut the carbon footprint of complex products, starting with electronics. Customers use us for product carbon footprints (LCA), supplier data collection and compliance answers, work that is still manual, expert-heavy and hard to trust. Small team, and customers already pay for the AI parts of the product. We want a backend-strong product engineer. You'd build LLM pipelines that map messy bills of materials to emission factors. Also agents that collect and check supplier data, and the evals that tell us when either is wrong. Python/Postgres, TypeScript/React, Kubernetes/AWS. You've shipped an LLM or agent system real users depend on. Not an ML research role. https://sluicebox.ai/careers/senior-ai-product-engineer To apply, send your CV and one LLM or agent system you shipped, with what it changed for users, to talent@sluicebox.ai. Mention HN."
+    },
+    {
+      "id": "hn_50723810",
+      "title": "Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-time | ₹12–22 LPA MICROCOM Group (Montreal,",
+      "company": "",
+      "score": 78,
+      "reason": "生成式AI工程师岗，LLM/RAG/Python/PostgreSQL技能高度重合，3+年经验匹配，但仅限印度时区且需轮班，远程地域受限。",
+      "url": "https://news.ycombinator.com/item?id=50723810",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-02T01:25:53+00:00",
+      "description": "Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-time | ₹12–22 LPA MICROCOM Group (Montreal, founded 1992; IT infrastructure, cybersecurity, business applications) is building an AI-driven management system for SMEs. A beta is in production: AI agents write, test and ship much of the code under our team's supervision. You'll own a section of the system as its product owner: find out why an AI agent gets stuck and fix it for good (prompts, tools, guardrails, retrieval), grow our knowledge base (embeddings, hybrid search, PostgreSQL + pgvector), build test benches, track AI cost. 3+ years, strong Python and SQL, LLM integration through APIs, RAG built end to end, fluent English. Full-time, 40 h/week, daytime in India (9 AM–6 PM IST), team rotation including weekends, plus a weekly Tuesday evening shift for our live team meeting with Montreal (30% night premium). Reliable internet with a backup (4G/5G) and a UPS required. Apply: send your CV (and GitHub/portfolio) to careers@microcom.ca, quoting A01-IN. Immediate joiners welcome."
+    },
+    {
+      "id": "hn_50729251",
+      "title": "Trivium China | Senior Full Stack Developer – Data Systems and Services | REMOTE (US) | Full-time Trivium China is a con",
+      "company": "",
+      "score": 78,
+      "reason": "数据平台全栈+Python/AWS+Agentic/RAG工作流与候选人高度契合，仅限美国远程是主要限制。",
+      "url": "https://news.ycombinator.com/item?id=50729251",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-02T14:11:31+00:00",
+      "description": "Trivium China | Senior Full Stack Developer – Data Systems and Services | REMOTE (US) | Full-time Trivium China is a consultancy that specializes in monitoring Chinese government policy. We are a small, fast-moving, highly specialized firm that punches well above its weight. Since our founding in 2017, we have become one of the most respected voices in our niche, and we work with some of the world’s largest companies, investors, and governments to help them understand Beijing’s goals, motivations, and likely future actions. Big data and AI are at the core of our evolving approach to policy monitoring and analysis. We are currently building a data platform consisting of systems that collect open-source policy information, process and enrich that data, and deliver it to our analysts and clients through a variety of channels. You will own that platform end to end, overseeing collection / ingestion, parsing pipelines, and APIs. You will also own the AWS infrastructure that keeps it all running. Our ideal candidate has at least 5 years of experience building or running APIs or data services offered to customers on a commercial basis. We prefer those with experience provisioning AWS infrastructure in data-heavy environments and architecting and implementing agentic workflows. Bonus points if you have fine-tuned a model or built a RAG system, can speak or read Chinese (or are willing to learn the basics - we work with Chinese-language data, so proficiency is helpful but not a must),"
+    },
+    {
+      "id": "hn_50722054",
+      "title": "ML6 | Senior AI Engineer | Python, TensorFlow, PyTorch, GCP, AWS, Azure | Full-time | Amsterdam, Berlin, Munich, Eindhov",
+      "company": "",
+      "score": 72,
+      "reason": "高级AI工程师岗，Python/PyTorch/Transformers与云端部署高度重合，但为欧洲现场/混合办公，远程不友好。",
+      "url": "https://news.ycombinator.com/item?id=50722054",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-01T22:36:38+00:00",
+      "description": "ML6 | Senior AI Engineer | Python, TensorFlow, PyTorch, GCP, AWS, Azure | Full-time | Amsterdam, Berlin, Munich, Eindhoven, Ghent (EU) On-site/hybrid We are an AI engineering company that builds end-to-end AI solutions. By applying the latest AI research, we keep our clients at the forefront of innovation. If you are interested check out: https://www.ml6.eu/en/customers/cases/ Work on innovative projects for the biggest clients across Europe such as Randstad, ASML, FUNKE, and many more! Whether it’s about leveraging LLMs to improve customer support, building data lakes on cloud platforms to improve storage or implementing models using sensor data for quality control. You can find it all at ML6. You will mostly work with Python and a range of ML frameworks such as TensorFlow, PyTorch, or HuggingFace Transformers and help bring application into production by building data pipelines and cloud infrastructure on all of the major cloud providers (GCP, AWS, Azure). Open roles include: • Senior AI Engineer • Senior Software Engineer • Medior AI Engineer • Squad Lead GenAI and many more! Apply now at https://jobs.ml6.eu/"
+    },
+    {
+      "id": "jobicy_165486",
+      "title": "Staff Software Engineer, Applied AI (Remote, US)",
+      "company": "Sayari",
+      "score": 72,
+      "reason": "应用AI高级工程岗，Agent/LLM与Python技能高度契合，但要求Staff级别且限美国远程。",
+      "url": "https://jobicy.com/jobs/165486-staff-software-engineer-applied-ai-remote-us",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-02T13:30:18+00:00",
+      "description": "📍 USA\nAbout Sayari : Sayari is the judgment infrastructure for trustworthy AI in economic security and commercial risk. The Sayari Commercial World Model resolves 11.7B+ primary-source records from 250+ jurisdictions forming the ground truth of global commerce. A Judgment Ontology, encoding over a decade of investigative tradecraft, and Superconductor, an agentic orchestration platform, deliver AI that reasons like an expert analyst, shows its work, and traces every finding to its source. Trusted by U.S. Customs and Border Protection, HM Revenue & Customs, and Fortune 500 enterprises, Sayari is used by thousands of professionals across 35+ countries to secure supply chains and dismantle illicit networks. Headquartered in Washington, D.C., with offices in London, Singapore, Tokyo, and Tel Aviv. ABOUT SAYARI Sayari is a venture-backed and founder-led global corporate data provider and commercial intelligence platform, serving financial institutions, legal and advisory service providers, multinationals, journalists, and governments. Thousands of analysts and investigators in over 30 countries rely on our products to safely conduct cross-border trade, research front-page news stories, confidently enter new markets, and prevent financial crimes such as corruption and money laundering. We at Sayari define our culture by a dedication to our mission of using open data to prevent illicit commercial and financial activity, a passion for finding novel approaches to complex problems, and an understanding that diverse perspectives create optimal outcomes. We embrace cross-team collaboration, encourage training and learning opportunities, and reward initiative and innovation. If you like working with supportive, high-performing, and curious teams, Sayari is the place for you. POSITION DESC…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4",
+      "title": "Twilio: Machine Learning Engineer 4",
+      "company": "Twilio",
+      "score": 72,
+      "reason": "ML工程师岗涉及语音/对话AI与LLM，与候选人深度学习+LLM应用经验高度契合，但限美国远程且级别偏高。",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-02T06:02:00+00:00",
+      "description": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Staff Machine Learning Engineer Who we are & why we’re hiring Twilio powers real-time business communications and data solutions that help companies and developers worldwide build better applications and customer experiences. Although we're headquartered in San Francisco, we have presence throughout South America, Europe, Asia and Australia. We're on a journey to becoming a global company that actively opposes racism and all forms of oppression and bias. At Twilio, we support diversity, equity & inclusion wherever we do business. About the job This position is needed to design and engineer AI powered features on Twilio’s Voice and Conversations Intelligence product as part of growing our investment in utilizing artificial intell…"
+    },
+    {
+      "id": "hn_50727185",
+      "title": "Virtusan | Senior AI Engineer | REMOTE (EU) | Full-time Virtusan is a device-agnostic health coaching platform for sleep",
+      "company": "",
+      "score": 72,
+      "reason": "远程EU、Python/FastAPI/LangGraph高度重合，但要求6年+ML与推荐/时序统计专长，候选人偏CV与LLM应用，部分匹配。",
+      "url": "https://news.ycombinator.com/item?id=50727185",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-02T09:58:48+00:00",
+      "description": "Virtusan | Senior AI Engineer | REMOTE (EU) | Full-time Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a library of science-based protocols. You will be our first and only AI specialist, reporting to the COO. You will own: - Models that turn biometrics from many wearables into states like recovery and stress load (personal baselines, device switches, missing metrics) - A recommendation engine with classical ML (not an LLM wrapper) that sequences protocols and learns from what users do and how their biometrics respond - Evaluation for every model we ship: offline metrics, online experiments, monitoring Stack: Python, FastAPI, LangGraph, Azure. We want 6+ years in ML, strong statistics, and real experience with time series, recommenders or causal/uplift methods. If interested, please send a resume to basak@virtusan.com."
+    },
+    {
+      "id": "hn_50723126",
+      "title": "Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid | English fluency required | Full-time | ",
+      "company": "",
+      "score": 68,
+      "reason": "远程优先的AI前沿工程岗，涉及RL基准/模型评估与候选人LLM工程经验契合，薪资透明，但部分项目需现场且门槛较高。",
+      "url": "https://news.ycombinator.com/item?id=50723126",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-02T00:11:40+00:00",
+      "description": "Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid | English fluency required | Full-time | $140K-$264K annual total comp (multiple) We are a people-first, boutique tech agency creating on-demand teams and software solutions for long-standing clients. These clients trust us to practice engineering excellence as though we were members of their own staff. Our leadership team is ex-Fortune 100 with software engineering backgrounds: we’re still coding. Notable recent projects include a gigantic ERP migration for Anduril, and working with Surge Labs to help develop some of the world’s frontier models. This is a remote-first agency, but some projects involve onsite work. I’m the founder and CEO, and I’m trying to do what I call “enlightened business”. I take responsibility for both staff and clients, and I look for people who approach their work with a similar sense of ownership. For December 2026 - our current work would especially benefit from from ai-forward senior engineering expertise that can design RL benchmarks, red-team model outputs, and create rubrics to evaluate and enhance the agentic coding capabilities of various frontier models. Applicants must meet a high bar - I intend to have a personal relationship with every hire. In return you’ll get: * Flexibility and a low-bureaucracy environment * Clients that won’t treat us like “just another agency” * Exposure to a wide variety of industries and modern challenges * Me as your personal champion "
+    },
+    {
+      "id": "hn_50732742",
+      "title": "https://huq.io/ Senior Full Stack engineer, with geospatial experience. £80k No visa sponsorship, 2 days a week in Londo",
+      "company": "",
+      "score": 62,
+      "reason": "地理空间+Python FastAPI+云数据管道与候选人GIS/遥感及后端经验高度契合，但要求TypeScript/Next.js全栈且需每周2天伦敦到岗，远程友好度低。",
+      "url": "https://news.ycombinator.com/item?id=50732742",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-02T17:53:03+00:00",
+      "description": "https://huq.io/ Senior Full Stack engineer, with geospatial experience. £80k No visa sponsorship, 2 days a week in London office. - Build and ship features in our Next.js / React / TypeScript platform — interactive maps, dashboards and data visualisations (deck.gl, Mapbox, H3). - Develop and maintain the API layer end-to-end: tRPC + GraphQL, Prisma/PostgreSQL, and our Python (FastAPI + Strawberry GraphQL) data backend querying BigQuery. - Build, run and troubleshoot data pipelines (Apache Beam/Dataflow, dbt, Airflow, Google Workflows/Batch) that transform signals into footfall, catchment, demographics and other insights, and into the feeds delivered to customers. - Contribute to our analytics-engineering models (dbt/SQL on BigQuery) and to reliable data deliver - Uphold quality and safety: automated tests, type checking, code review and dependency/supply-chain security - Collaborate closely with data, product and other engineers; help shape architecture and technical direction. - Senior-level experience as a full-stack engineer shipping production software. - Strong TypeScript with React and a modern framework (ideally Next.js / App Router). - Strong Python for backend services and/or data processing. - Solid SQL and data modelling against a relational database and/or cloud data warehouse. - Designing and consuming APIs (REST / tRPC / GraphQL) and working with an ORM (e.g. Prisma) and PostgreSQL. - Hands-on with a major cloud (GCP preferred), Git, and CI/CD. Send CV to josh.h"
+    },
+    {
+      "id": "hn_50721824",
+      "title": "Radar Labs | Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) | Remote (US), NYC | Full Time | ht",
+      "company": "",
+      "score": 62,
+      "reason": "Radar Labs做地理空间基础设施与ML，与GIS/遥感背景及Python/AWS高度契合，但仅限美国远程且主力为Rust/TS",
+      "url": "https://news.ycombinator.com/item?id=50721824",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-01T22:16:32+00:00",
+      "description": "Radar Labs | Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) | Remote (US), NYC | Full Time | https://radar.com - Radar is location infra and intelligence - Doing 1B+ API calls per day - Our main languages are Rust and TypeScript, we also use mobile and offline pipeline languages (Python, Scala, and Terraform). - We're based in NYC with our HQ in Union Square and remote friendly (US) Interesting things we're working on: - HorizonDB, our Geospatial database written in Rust - Agents and MCP tools to visualize and debug location data at scale - Anomaly detection to identify spoofed locations using device, IP, and real world location signals - Mobile infrastructure that automatically configures itself optimizing battery-life and location accuracy for different use-cases over time - Multi-Region AWS K8s deployment, 99.99%+ availability Check out our jobs page here: https://radar.com/jobs#jobs If you have any questions, feel free to reply here or you can e-mail me at tim@radar.com"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer",
+      "title": "Viamo: Senior Full Stack Engineer",
+      "company": "Viamo",
+      "score": 62,
+      "reason": "全栈+GenAI语音技术方向与候选人AI应用/LLM经验部分契合，但要求全栈工程且未明确薪资，远程友好度中等。",
+      "url": "https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-02T10:01:23+00:00",
+      "description": "Headquarters: Canada, CA Senior Full Stack Engineer About Viamo Mobile technology is revolutionizing how organizations engage with their end users. More than 96% of the world’s population has access to a mobile phone, meaning it is now possible to reach nearly every single person on the planet . Yet 3 billion people living in emerging markets still lack access to relevant, timely, and engaging information in their local languages, and their voices remain underheard. The organizations that serve them lack the technology and capacity to reach them, and many are unaware of the power of mobile technology to meet their organizational goals. Viamo connects individuals and organizations using digital technology to make better decisions. Viamo is the #1 Digital Platform connecting these organizations to the Next Billion users who don't have access to the internet, and we are well on our way to meeting our goal of reaching 100 million people annually. About the role We are looking for a Senior Full Stack Engineer to join our growing, multinational team of engineers. We work passionately to improve the quality of life for people in lower and middle income countries through high quality digital services with human centered design bridging the gaps of commerce, education and health. All our users need is a simple mobile phone and a mobile connection to get access to the information and services they need to succeed and thrive. As a Senior Full Stack Engineer at Viamo, you and your team will be responsible for multiple exciting projects. You will be building, maintaining, and scaling a large-scale platform that handles millions of voice and SMS interactions every month. You and your team will be innovating on and scaling GenAI and language AI voice technologies for people in low-res…"
+    },
+    {
+      "id": "hn_50722686",
+      "title": "Don't Use This Code: https://dutc.io | Training & Consulting | Full-Time (W-2) | Fully Remote (US-only) Don't Use This C",
+      "company": "",
+      "score": 60,
+      "reason": "Python/PyData培训咨询岗，技术栈重合但偏教学与数据科学，非AI工程落地，且仅限美国远程。",
+      "url": "https://news.ycombinator.com/item?id=50722686",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-01T23:34:22+00:00",
+      "description": "Don't Use This Code: https://dutc.io | Training & Consulting | Full-Time (W-2) | Fully Remote (US-only) Don't Use This Code's mission statement grew out of a joke… let's look at something amazing that will change the way you think about this programming language feature or this open source library… just DON'T USE THIS CODE. I (the poster of this) made a little of a name for myself in the Python community through this very approach. See: https://pyvideo.org/speaker/james-powell.html or https://www.youtube.com/@dutctv or https://www.youtube.com/@PyDataTV/search?query=james%20powel... The core principle is: true expertise and expert knowledge is worthwhile to develop and disseminate (and this is true even if the LLM is doing a lot of the typing.) To this end, our goal is to deliver a combination of training, consulting, and hybrid coaching services to clients in the tech industry, in financial services, and at large-scale scientific research facilities. In fact, on the back of some recent successes, we are gearing up to build up a team and dramatically expand this work. Our work involves a lot of data analysis, data visualization, modelling, simulation, and experiment tooling system and infrastructure, and is currently very Python and PyData heavy. We are looking to hire both junior and senior technical leads, as well as instructors: - Senior Tech Lead: https://docs.google.com/document/d/1FVtnVd2WuCdGszjsc6JNEntn... - Junior Tech Lead: https://docs.google.com/document/d/1FVtnVd2"
+    }
+  ]
+}
