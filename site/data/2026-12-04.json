@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:18:32.379180+00:00",
+  "count": 12,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+      "title": "Bounteous: Lead Forward Deployed Engineer",
+      "company": "Bounteous",
+      "score": 78,
+      "reason": "Claude Agentic系统交付岗，与候选人LLM/Agent/RAG及端到端交付经验高度契合。",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-03T10:20:08+00:00",
+      "description": "Headquarters: Frisco, TX Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. The Lead Forward Deployed Engineer (FDE) is the senior technical anchor for Bounteous client engagements built on Claude. You embed with client teams, find the workflows where agents change business outcomes, and ship governed, production-grade agentic systems on Anthropic's stack. The role combines hands-on engineering, solution architecture, and client leadership. You are the person a client's engineering leadership calls when an agent has to work in production, not just in a demo. You will lead integrated squads using Bounteous Arc, our framework for running a hardened, repeatable, governable agentic development lifecycle with Claude Code. You will also turn what you learn in the field into reusable patterns for every engagement that follows. Key Responsibilities Technical Leadership & Architecture Own the end-to-end technical design of agentic solutions on Claude, from discovery and workflow mapping through production rollout and continuous improvement. Match autonomy to the use case using Anthropic's agent design patterns: start with the simplest composable workflow (prompt chaining, routing, parallelization) and move to orchestrator-subagent or evaluator-optimizer designs only when the tas…"
+    },
+    {
+      "id": "jobicy_166691",
+      "title": "Senior Python Backend Engineer",
+      "company": "BriteCore",
+      "score": 75,
+      "reason": "Python后端+AI Agent/MCP/LangGraph/AWS与候选人AI应用开发方向高度匹配，仅地域限制拉低。",
+      "url": "https://jobicy.com/jobs/166691-senior-python-backend-engineer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-03T15:28:28+00:00",
+      "description": "📍 Argentina,  Brazil\nAI for Makers We're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired. We don't talk about the future of engineering. We're living it. Logistics This is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position. Please submit your resume in English . Our tools & stack - Python, MySQL, AWS - Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP What you'll do - Push production AI agents into the platform's most complex flows. Build the MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter - Build the integration layer that powers the platform and the AI agents on top of it: identity, e-signature, real time data services. Every call has a user or an agent on the other end - Build the rules engines, configuration runtime, and AI Copilots that turn the platform into a product factory. Customers ship entirely new products without us touching the code - Bring whole companies onto the platform: importer pipelines, schema mapping, hard go-live dates. Every customer's data shape is different. Every cutover has a deadline that doesn't move - Engineer the multi-tenant infrastructure companies run on. Async workers, document pipelines, scheduled jobs touching every site. The AI agent fleet is joining them tenant by tenant - Design the public APIs the entire customer ecosystem runs on, with AI agents as first-class consumers and the contracts that let new endpoints ship at speed What you'll b…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
+      "title": "Kit: Senior Software Engineer II, Agentic Apps",
+      "company": "Kit",
+      "score": 72,
+      "reason": "Agentic应用工程岗，与候选人LLM/Agent/RAG工程方向高度契合，100%远程且AI-first，仅需补充应用交付经验。",
+      "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-03T16:20:33+00:00",
+      "description": "Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent and 100% remote. We are proud to have built a product that our customers love, and we look for people who have enthusiasm and belief in our mission, vision, and values to join our team. We're also embracing AI thoughtfully — both in how we build and how we hire to ensure our team is adaptable, innovative, and ready for what's next. The role Creators use Kit's first-party apps and integrations to connect Kit to the rest of their business. Today we build and maintain these apps by hand, with help from an agency partner. That doesn't scale. We're looking for a Senior Software Engineer II to own app delivery and maintenance end to end, so a small team can support creators of every size. You'll be the first engineer on the Apps squad. Your focus is shipping high quality apps at a high pace, and maintaining them to an industry-best standard. To get there, you'll take a systems-level view and build on Kit's coding agent. You'll work closely with our AI Developer Experience squad, which builds the coding agent. You'll own the creator experience of every app you build, and you're free to improve Kit's platform when that makes those apps better. This is a full-time IC role for an AI-first, produ…"
+    },
+    {
+      "id": "jobicy_166693",
+      "title": "Senior Python Backend Engineer, Financial Systems",
+      "company": "BriteCore",
+      "score": 72,
+      "reason": "Python后端+LangChain/LangGraph/AWS与候选人LLM工程栈高度重合，但限阿根廷/巴西且偏金融后端。",
+      "url": "https://jobicy.com/jobs/166693-senior-python-backend-engineer-financial-systems",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-03T15:28:55+00:00",
+      "description": "📍 Argentina,  Brazil\nAI for Makers We're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired. We don't talk about the future of engineering. We're living it. Logistics This is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position. Please submit your resume in English . Our tools & stack - Python, MySQL, AWS - Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP What you'll do - Push production AI agents into the platform’s most complex flows, and build the Python services and MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter - Build the integration backbone the platform runs on: payments, identity, e-signature, real time data, at the latency live decisions demand - Build out the rules engines and configuration runtime that turn the platform into a product factory, with customers shipping entirely new products on top of us without us touching the code - Migrate whole companies onto the platform: importer pipelines, batch reconciliation services, zero data loss - Build and scale the multi-tenant batch systems that move real money every night: settlement runs, document pipelines, async workers, where every customer’s data has to stay correct under load - Design the public APIs the entire customer ecosystem runs on, with AI agents as first-class consumers and the contracts that let new endpoints ship at speed - Build the financial systems behind every dollar that moves through the platform: billin…"
+    },
+    {
+      "id": "jobicy_166438",
+      "title": "ShareCare - AI Engineer",
+      "company": "Silver.dev",
+      "score": 72,
+      "reason": "AI工程师岗位强调Agentic工程与高产出交付，与候选人LLM/Agent及端到端AI交付经验高度契合",
+      "url": "https://jobicy.com/jobs/166438-sharecare-ai-engineer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-03T13:39:00+00:00",
+      "description": "📍 Argentina\nShareCare Sharecare is the leading digital health company that helps people – no matter where they are in their health journey – unify and manage all their health in one place. Our comprehensive and data-driven virtual health platform is designed to help people, providers, employers, health plans, government organizations, and communities optimize individual and population-wide well-being by driving positive behavior change. Driven by our philosophy that we are all together better, at Sharecare, we are committed to supporting each individual through the lens of their personal health and making high-quality care more accessible and affordable for everyone. To learn more, visit www.sharecare.com . About the role As the AI Engineer , you will play a critical role across vision, strategy, operations, and execution for defining and driving the transformation of Sharecare into the era of agentic engineering. We are looking for engineers who can take a big problem domain we hand to them, disappear into it, and they come back with it working, documented, and theirs. We don’t need to check their work or meddle, because checking isn’t unnecessary. The people who have struggled here waited for scoped tickets to tell them what to do, but that’s what we have agents for. Requirements Demonstrate you can ship daily at high volume with a fleet of AI agents . In the interview we'll ask to see your actual setup and what you let it do unsupervised. \"I use Copilot sometimes\" is not this. You've owned architecture across multiple companies or many codebases: staff-plus IC, chief-architect, or platform-consulting background. You've seen a dozen ways teams ship and you have opinions with scars behind them. When handed an ambiguous, ugly, load-bearing problem, your instinct is to take it whole…"
+    },
+    {
+      "id": "hn_50742258",
+      "title": "StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distribute",
+      "company": "",
+      "score": 72,
+      "reason": "AI Agent分布式运行时岗位，与LLM/Agent工程方向高度契合，明确远程仅需2h CET重叠，但核心用Go需适应。",
+      "url": "https://news.ycombinator.com/item?id=50742258",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-03T07:54:32+00:00",
+      "description": "StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a problem before designing your own. We don't read resumes. We look at work you've done. No public work? A pull request counts too. Apply here: https://staysup.io/apply"
+    },
+    {
+      "id": "jobicy_166687",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "BriteCore",
+      "score": 70,
+      "reason": "前向部署工程师用Python+AI API交付方案，契合端到端交付优势，但限阿根廷/巴西。",
+      "url": "https://jobicy.com/jobs/166687-senior-forward-deployed-engineer-4",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-03T15:28:24+00:00",
+      "description": "📍 Argentina,  Brazil\nSummary Our team is growing, and we’re looking for a Senior Software Engineer to help shape the future of technology services for Property & Casualty (P&C) carriers. This is a customer facing role focused on implementing AI powered solutions and configuring our platform with Python, MySQL and automation tools. You’ll collaborate closely with customers to translate business needs into technical outcomes, ensuring our AI enhanced systems deliver performance, reliability and impact. If you love solving complex problems, thrive in AI driven environments, and enjoy working closely with customers to deliver secure, scalable solutions, we’d like to chat with you. This is a fully remote based role, however candidates must be located in Argentina or Brazil . This is a long-term Independent Contractor position. Note: please submit your resume in English . What you'll do Work directly with customers to understand business needs and translate them into AI enhanced technical solutions Configure and extend our platform using Python, MySQL and AI APIs to deliver intelligent functionality Partner with product management to launch secure, user friendly features that integrate automation, predictive analytics and natural language capabilities Collaborate with stakeholders to define AI driven requirements, manage expectations and drive on time delivery Thrive in an Agile environment with Scrum, automated testing, continuous integration, code reviews and version control Deliver projects on time based on the defined Statement of Work and communicate progress effectively with customers Own the creation and maintenance of validation tests focused on ensuring accuracy and integrity of AI powered workflows Leverage AI throughout the implementation process to optimize workflows, automate complex…"
+    },
+    {
+      "id": "hn_50746187",
+      "title": "Taskade ( https://www.taskade.com ) | AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Des",
+      "company": "",
+      "score": 70,
+      "reason": "AI Forward Deployed/全栈岗位明确远程，AI应用与Agent方向与候选人LLM/RAG经验高度契合",
+      "url": "https://news.ycombinator.com/item?id=50746187",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-03T14:26:34+00:00",
+      "description": "Taskade ( https://www.taskade.com ) | AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager | San Francisco / Singapore / REMOTE | Full-time Taskade is the AI-native workspace where one prompt creates a live app. Taskade Genesis combines an AI app builder, custom AI agents, and workflow automations. More than 150,000 apps have been built, and more than 3,000,000 automations have run. We are a small team that ships every week. - AI Forward Deployed Engineer | San Francisco or REMOTE | https://www.taskade.com/jobs/ai-forward-deployed-engineer - Full Stack Engineer | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/full-stack-engineer - Front-end Engineer | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/front-end-engineer - Product Designer | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/product-designer - Product Growth | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/product-marketing-growth - Community / Social Media | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/community-social-media - Copywriter | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/copywriter-editor - Content Manager | San Francisco, Singapore, or REMOTE | https://www.taskade.com/jobs/content-manager-editorial Apply on the role page, or email jobs@taskade.com. We read every note. Compensat"
+    },
+    {
+      "id": "hn_50740373",
+      "title": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$1",
+      "company": "",
+      "score": 68,
+      "reason": "AI工程师(前向部署)用Python/TS构建LLM Agent生产系统，与候选人LLM/Agent经验契合，但需LA本地及美国工作授权。",
+      "url": "https://news.ycombinator.com/item?id=50740373",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-03T03:31:04+00:00",
+      "description": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US work authorization. To apply, email meyuhas@via-agentic.com with your CV or LinkedIn and one AI workflow you're proud of."
+    },
+    {
+      "id": "jobicy_166319",
+      "title": "Applied Research Scientist, AI Research",
+      "company": "Descript",
+      "score": 62,
+      "reason": "AI研究科学家涉及多模态模型训练，与深度学习/CV经验部分重合，但偏研究且要求更高学术背景。",
+      "url": "https://jobicy.com/jobs/166319-applied-research-scientist-ai-research",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-03T13:11:04+00:00",
+      "description": "📍 USA\nDescript 's Research team builds the models behind the product's most distinctive features: Video Regenerate and lipsync, video translation, zero-shot voice and roomtone cloning, and Studio Sound. We don't build general-purpose generative models. We pick specific problems in the editing workflow and build specialized models for them. This isn't research for its own sake. Everything we build is meant to ship, and most of it has, going from prototype to a production feature used by millions of creators within months. This role is focused on multimodal understanding: training models to perceive edited media the way a human video editor does. Underlord, our AI editing agent, reasons about a project largely through a textual representation of it. Giving it direct perception of the media it's working on is what will let it judge its own output and reason about the creative choices in an edit, not just the structure of a project. It's also an open research problem, since there's no settled way to represent or evaluate editorial craft, whether a cut lands or whether the pacing works. We have a unique dataset to work with. Some recent work from the team: Audio editing by latent inpainting : regenerating a masked span of speech Video Regenerate : regenerating a speaker's lower face to match new or translated audio Jumpcut Smoothing : generating a bridge across a cut so the join plays like a continuous take Anchored Tree Sampling : tree-based imputation that bounds drift in long video generation PoDAR : disentangling power from semantics in audio latents to make them easier to model More at descript.com/research . What you'll do Multimodal understanding: build vision-language systems that let Descript's agentic editing features reason over the visual and audio content of a project…"
+    },
+    {
+      "id": "jobicy_166424",
+      "title": "Senior MLOps Engineer - Advertising",
+      "company": "Truelogic",
+      "score": 62,
+      "reason": "MLOps工程岗涉及LLM与生产ML部署，与候选人模型部署经验契合，但LATAM时区与MLOps专精要求有差距。",
+      "url": "https://jobicy.com/jobs/166424-senior-mlops-engineer-advertising",
+      "source": "Jobicy",
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "posted_at": "2026-12-03T13:37:13+00:00",
+      "description": "📍 LATAM\nAbout Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client A premier digital-first creative and technology agency, they craft innovative, immersive web experiences that delight clients and their customers. Working at the intersection of cutting-edge technology and design, their teams balance ambitious technical innovation with real-world standards for high performance, security, and accessibility. Job Summary You will join the AI/ML Engineering team to support the scalability, reliability, and deployment of production machine learning infrastructure. Collaborating closely with multi-disciplinary engineering, design, and quality assurance teams, as well as client stakeholders, you will build and maintain scalable, precise, and engaging ML solutions. Project initiatives span a diverse set of use cases, including audience segmentation, dynamic content generation, spell-checking, and large language modeling (LLM). Responsibilities Buil…"
+    },
+    {
+      "id": "hn_50744204",
+      "title": "Kadoa | Forward Deployed Web Scraping Engineer | Remote | Full-Time | https://kadoa.com We are building the web data lay",
+      "company": "",
+      "score": 60,
+      "reason": "远程Web数据抓取工程岗位，Python与AI Agent经验相关，但偏爬虫方向与候选人主线略有偏差",
+      "url": "https://news.ycombinator.com/item?id=50744204",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-03T11:37:41+00:00",
+      "description": "Kadoa | Forward Deployed Web Scraping Engineer | Remote | Full-Time | https://kadoa.com We are building the web data layer for finance. Our coding agents build, monitor, and repair deterministic web scrapers and data pipelines that produce reliable datasets for the world's top investment firms. https://www.kadoa.com/careers/web-scraping-engineer Reasons you’d love working with us: * Work with a a lean and very talented team of engineers in a drama-free and distraction-light environment. * All founders have spent years in the trenches writing code and still do it almost every single day. * Fully remote job with flexible working hours and vacation. * Work at the forefront of applied AI in finance. Our agents are in use for mission critical production pipelines. * Minimal distance between the code you ship and the customers who use it. You will get to work with some of the world's top investment firms. If you're interested, please submit this form: https://forms.gle/JRYUvcbkcdMNejzG9 and I'll be in touch. Not a fan of doing this, but similar to others, my inbox is drowning in AI-generated job applications."
+    }
+  ]
+}
