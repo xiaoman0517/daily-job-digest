@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:11:01.807515+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "jobicy_159001",
+      "title": "Tech Lead",
+      "company": "Enumerate",
+      "score": 72,
+      "reason": "AI技术负责人岗需端到端AI方案架构与交付，与候选人AI模型部署及LLM应用经验高度契合，远程且限LATAM时区稍有限制",
+      "url": "https://jobicy.com/jobs/159001-tech-lead",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-05T03:09:43+00:00",
+      "description": "📍 LATAM\nThe Tech Lead is responsible for translating product ideas and data science capabilities into production-ready AI solutions. This role partners closely with Product Management and the Data Science Leader to rapidly design, prototype, and ship AI-driven features that deliver measurable business value. This is a highly hands-on technical leadership role focused on speed, pragmatism, and production quality, balancing experimentation with scalable engineering practices. This is a remote opportunity. We are seeking contractors located in LATAM who are comfortable working in an English-speaking professional environment. Key Responsibilities AI Solution Delivery & Architecture Lead the technical design and implementation of AI-powered product features from concept through production. Own end-to-end architecture for AI solutions, including data flows, model integration, APIs, and application integration. Make pragmatic decisions to accelerate delivery while maintaining system integrity. Ensure AI solutions are secure, observable, scalable, and aligned with platform standards. Pod Leadership & Execution Act as the technical lead for a cross-functional AI Pod. Break down product requirements into executable technical workstreams and prototypes. Guide rapid iteration cycles, proofs-of-concept, and MVPs, balancing experimentation with production readiness. Review code, architecture, and technical decisions to maintain quality and velocity. Product & Data Collaboration Partner closely with Product Management to shape problem definitions, success metrics, and delivery plans. Collaborate with the Data Science Leader to integrate models, analytics, and data assets into product workflows. Translate data science outputs into consumable APIs, services, and product features. Provide techni…"
+    },
+    {
+      "id": "hn_50759755",
+      "title": "Enveritas (YC S18, non-profit) | Backend Software Engineer | Remote (Global) | https://enveritas.org/jobs/ Enveritas is ",
+      "company": "",
+      "score": 65,
+      "reason": "Python、PostGIS、Docker、AWS高度重合，全球远程，地理空间数据经验加分，匹配度较高。",
+      "url": "https://news.ycombinator.com/item?id=50759755",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-04T12:14:57+00:00",
+      "description": "Enveritas (YC S18, non-profit) | Backend Software Engineer | Remote (Global) | https://enveritas.org/jobs/ Enveritas is a 501(c)(3) nonprofit working on sustainability issues facing smallholder coffee farmers. We collect field data in 30+ countries and build systems for analyzing risks in coffee, cocoa, and tea supply chains (including EUDR-related deforestation checks). * Backend Software Engineer (Python, PostgreSQL/PostGIS, Docker, AWS, Terraform) - $135-$155k - https://enveritas.org/jobs/backend-software-eng/#10d7adef8us (worldwide remote)"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer",
+      "title": "Climavision: Data Platform Engineer",
+      "company": "Climavision",
+      "score": 62,
+      "reason": "气象数据平台与遥感/时序数据处理背景契合，Python技能匹配，但主栈C#/.NET及数据湖技术非候选人核心，且限美国远程。",
+      "url": "https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-04T16:20:08+00:00",
+      "description": "Headquarters: United States Data Platform Engineer Remote | United States About Climavision At Climavision, we’re rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the world’s largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC. The Work Climavision’s Data Platforms team builds the systems that deliver our weather data to customers and to the teams across the company who rely on it. We are hiring a Data Platform Engineer to build and improve that platform. You will own features from start to finish, work alongside experienced engineers, and grow your skills on data and API systems that support real customers and real weather events. Responsibilities Develop and maintain backend services, APIs, and data platform components in C# / .NET and Python. Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg Design and implement data models optimized for the storage, processing, and retrieval of time series data. Build and maintain the services that ingest, transform, store, and serve weather data, including radar data, station observations, model output, and derived products, through Aries. Store…"
+    }
+  ]
+}
