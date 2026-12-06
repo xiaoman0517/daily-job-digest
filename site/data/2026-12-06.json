@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:56:08.590039+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "jobicy_167674",
+      "title": "AI Platform Engineer",
+      "company": "Polygon Labs",
+      "score": 72,
+      "reason": "AI平台/Agent工程与候选人LLM/Agent/RAG经验高度契合，但需区块链背景且远程限EMEA/USA",
+      "url": "https://jobicy.com/jobs/167674-ai-platform-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-06T04:25:58+00:00",
+      "description": "📍 EMEA,  USA\nAbout Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services and technologies to instantly and reliably move money anywhere, and put it to work. Its infrastructure has facilitated trillions of dollars in onchain value transfer and supported millions of transactions daily for some of the globe's largest banks, fintechs, enterprises, and consumer applications. AI Platform Engineer About the Role We are hiring an AI Platform Engineer to help build the platform that powers every agent at Polygon Labs. Polygon is a cryptocurrency company focused on on-chain payments infrastructure. As we shift to having agents manage the majority of work across engineering, business development, compliance, support, and finance, people will supervise and guide those agents while making key decisions. You will join a small, flat Platform Team reporting to the AI Platform Lead. This team owns the entire AI platform, including the agent runtime, MCP servers, guardrails, evaluations, observability, and spend tracking. The team proactively identifies opportunities where AI can accelerate, improve, or automate work company-wide—including tasks that haven’t yet been automated. Our internal customers are Operators: domain experts in every function who manage fleets of agents and define standards of quality. This is a hands-on IC role, where you will write code, ship to production, and take ownership of your deliverables. Your Responsibilities Move agentic workflows into production, taking prototypes to robust systems for real users and owners, with SLAs (e.g. spec-to…"
+    },
+    {
+      "id": "hn_50779278",
+      "title": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find e",
+      "company": "",
+      "score": 72,
+      "reason": "AI编程Agent评估自由职业，远程高薪且契合LLM/Agent经验，但为评估类兼职非核心开发。",
+      "url": "https://news.ycombinator.com/item?id=50779278",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-05T23:48:37+00:00",
+      "description": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.com/projects/coding-expert-ai-trainer I'm Alex, co-founder of Clera. Happy to answer questions about the project in the thread. More on the work and experience in my reply."
+    },
+    {
+      "id": "jobicy_163496",
+      "title": "Forward Deployed Engineer",
+      "company": "Fin",
+      "score": 62,
+      "reason": "前向部署工程师需AI Agent落地与客户交付能力，与候选人LLM/Agent及端到端交付经验较契合，但地点限美国。",
+      "url": "https://jobicy.com/jobs/163496-forward-deployed-engineer-14",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-06T03:14:09+00:00",
+      "description": "📍 USA\nFin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce. What's the opportunity? As Fin becomes mission-critical for our most strategic customers, we’re growing our team of Forward Deployed Engineers to help bridge the gap between customer needs and product innovation. As a Forward Deployed Engineer, you’ll work hands-on with strategic customers, partnering closely with our R&D and Go-to-Market teams to design and deliver high-impact solutions. You’ll go beyond implementation - helping shape product direction, influence roadmap decisions and ensure Fin delivers real, measurable business outcomes in complex, real-world environments. If you’re excited by ownership, creativity and solvi…"
+    }
+  ]
+}
