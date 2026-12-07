@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:43:30.425355+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer",
+      "title": "Intermedia: Forward Deployed Engineer",
+      "company": "Intermedia",
+      "score": 72,
+      "reason": "FDE岗用LLM/API/提示工程做AI应用落地，与候选人AI应用与Agent开发背景高度契合。",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-06T13:40:04+00:00",
+      "description": "Headquarters: United States About the Role Intermedia is looking for a Forward Deployed Engineer (FDE) to join our AI FDE team and help accelerate the adoption and business impact of AI across the organization. In this role, you will work directly with business and technical teams to identify high-value opportunities for AI, rapidly prototype solutions, and help move successful concepts into production. You will operate at the intersection of business problems, AI technology, software engineering, and process transformation—turning ambiguous needs into practical solutions that deliver measurable value. Unlike a traditional software engineering role, you will spend significant time embedded with stakeholders, understanding workflows and business challenges before determining how technology should solve them. You will combine technical skills with strong business judgment, moving quickly from discovery and experimentation to working prototypes and scalable solutions. You will collaborate closely with AI Engineers, Data Scientists, Product, Security, Legal, IT, and operational leaders to ensure AI solutions are useful, scalable, secure, and aligned with Intermedia's standards for responsible AI. What you will be doing: Partner directly with business teams to understand workflows, pain points, and opportunities where AI can improve productivity, customer experience, decision-making, or operational effectiveness. Translate ambiguous business problems into clearly defined AI use cases, technical requirements, and executable solutions. Rapidly prototype and develop AI-powered applications, workflows, integrations, and automations. Build solutions using large language models (LLMs), APIs, prompt engineering, workflow automation, and lightweight software development. Develop wor…"
+    },
+    {
+      "id": "jobicy_167797",
+      "title": "AI Builder",
+      "company": "Wellhub",
+      "score": 62,
+      "reason": "AI Builder岗位构建Agent与自动化，与候选人LLM/Agent/RAG经验高度契合，但仅限巴西本地。",
+      "url": "https://jobicy.com/jobs/167797-ai-builder",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-07T04:42:31+00:00",
+      "description": "📍 Brazil\nYour wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company. We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passion and creativity push boundaries to create real impact. Your contributions will help shape a healthier, more balanced world for you and millions of people globally. Join us in redefining the future of wellbeing! THE OPPORTUNITY We are hiring an AI Builder in Brazil ! This is a Remote – Brazil position, meaning you can work from anywhere within the country. Please note that this role is only open to candidates in Brazil . This role is to join Build, the team leading Wellhub's AI transformation across our global Go-to-Market organization — spanning the entire Global Revenue and Marketing team. Build is an organization acting as the hub of a hub-and-spoke model that serves Operate, Sense, Sales, Success, and Channel Strategy across every market where we operate. In this role, you will join the Agents Platform team and work as an embedded Builder on one of our highest-priority AI initiatives. You will build, test, and run the agents, skills, and automations that our sellers, marketers, and success teams use every day. Working under the guidance of Build leadership, you will own a clearly defined scope, grow quickly into broader ownership, and turn AI ambition into production systems th…"
+    },
+    {
+      "id": "jobicy_159374",
+      "title": "SDK Engineer - Python",
+      "company": "Supabase",
+      "score": 62,
+      "reason": "Python SDK开发与候选人Python能力重合，远程友好，但偏库作者方向，与AI/Agent工程经验关联有限。",
+      "url": "https://jobicy.com/jobs/159374-sdk-engineer-python",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-07T04:04:43+00:00",
+      "description": "📍 Anywhere\nAbout Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We're looking for a SDK Engineer - Python to join our SDK team and own how developers talk to Supabase from Python. You'll work closely with the rest of the SDK team, our Auth, Realtime, Storage, PostgREST, Functions, CLI and Docs teams, and the open-source community, helping us make the Python SDK a library Python developers genuinely enjoy using. Python developers reach Supabase from backend services, data pipelines, notebooks, and a growing number of AI agents and agent frameworks. The Python SDK is how all of them talk to the platform: database queries, auth, storage, realtime and edge functions, in both sync and async flavors. This is a library-authoring role, and the work happens in the open: public repos, public issue trackers, and API decisions whose consequences last for years. If you get satisfaction from a type checker that catches the bug before your users do, from an async client that cleans up after itself, and from an issue tracker that isn't a graveyard, you'll like it here. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions. What You'll Be Responsible For Build and evolve our Python SDK across database, auth, storage, realtime and functions, with both sync and async APIs that feel natural in Python. Start new things. Alongside the maintenance work, find what's missing, make the case for it, and build it. Nobody will hand you the list. Work in the open. Triage inbound issues…"
+    }
+  ]
+}
