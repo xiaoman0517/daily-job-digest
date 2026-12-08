@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T11:05:39.079033+00:00",
+  "count": 7,
+  "jobs": [
+    {
+      "id": "hn_50795478",
+      "title": "Matcha.fm | REMOTE (Worldwide: US / Canada / Europe / UK / LATAM) | Full-time | https://matcha.fm I'm a repeat founder w",
+      "company": "",
+      "score": 78,
+      "reason": "创始软件工程师做Agent搜索产品，与LLM/Agent经验高度契合，全球远程仅需部分美欧时区重叠，匹配度高。",
+      "url": "https://news.ycombinator.com/item?id=50795478",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-07T14:15:05+00:00",
+      "description": "Matcha.fm | REMOTE (Worldwide: US / Canada / Europe / UK / LATAM) | Full-time | https://matcha.fm I'm a repeat founder working on agents that cut the noise in search. Looking for a great builder (founding software engineer) and a great marketer. Fully remote anywhere in the world, with some US / EU timezone overlap. The same salary regardless of where you live + calm, low-distraction culture. Founding Software Engineer : https://matcha.fm/apply/fse Founding Marketer : https://matcha.fm/apply/marketing"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences",
+      "title": "Mercury: Senior Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "score": 78,
+      "reason": "LLM应用与Agent工作流开发，与候选人当前LLM/Agent/RAG方向高度契合，仅限美加时区略有限制。",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-07T18:32:12+00:00",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. James Goodfellow, working at Smiths Industries, uncovered the insights that you needed something you have (a card) and something you know (a PIN). Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Like the ATM, Mercury is building technology that pushes forward financial interfaces for the long term. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. It lets users understand their finances and take action in plain language, from asking about cash flow to sending payments, issuing cards, and managing invoices. With the product now in customers' hands, the work is to evolve it, extend its capabilities, and find new ways to leverage LLMs to give Mercury customers a more powerful banking* experience. What you'll do Ship new capabilities users love: Design and ship new Command skills, the domain-specific instruction sets that teach the model how to handle workflows like sending money, managing invoices, and understanding cash flow Design and build agentic workflows in Command, defining the architecture for how multi-step agent interactions should work as we extend what the product can do on a customer's behalf Work with backend teams to define tool schemas for new capabilities, shaping the data contracts between Mercury's business logic and the model Own new capabilities end to end, from the system prompt to th…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai",
+      "title": "Seeq: Senior Backend Software Engineer - AI",
+      "company": "Seeq",
+      "score": 72,
+      "reason": "全远程，AI系统与Agentic工作流、后端平台与候选人LLM/Agent及Python工程背景高度契合。",
+      "url": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-08T10:20:08+00:00",
+      "description": "Headquarters: United States Seeq builds advanced analytics software for customers in process manufacturing industries such as pharmaceuticals, mining, renewables, and energy — organizations with massive amounts of time-series and event data from industrial operations. We are a fully remote company that has operated this way from the start, using tools like Zoom, Slack, and our homegrown Qube virtual office to collaborate as if we were in the same building. Our teams iterate using agile practices and care deeply about clear communication, shared learning, and delivering software that exceeds customer expectations. Role Overview The Senior Backend Software Engineer - AI is a hands-on engineer who helps design, build, and scale the backend platforms and AI systems supporting Seeq’s intelligent applications. You will work on complex technical challenges involving production AI systems, agentic workflows, distributed systems, and backend platforms and agentic systems, helping establish the shared infrastructure, services, APIs, and engineering patterns that allow AI-enabled capabilities to operate reliably and safely at scale across Seeq. This is a deeply hands-on role. You will combine experience building AI systems with strong backend and distributed systems expertise, and continued involvement in designing, coding, debugging, and shipping production software. A Senior Software Engineer at Seeq is a highly independent and productive engineer who owns complex work, contributes to technical decisions, and begins taking on broader leadership and mentorship responsibilities. Primarily operates within their team while collaborating effectively with other teams. Key Responsibilities Design and build backend and AI platform capabilities: Contribute to architecture, patterns, and …"
+    },
+    {
+      "id": "jobicy_168009",
+      "title": "Backend Engineer, Trusted Agentic Development",
+      "company": "GitLab",
+      "score": 68,
+      "reason": "GitLab后端工程师做Agentic开发可信验证，与LLM/Agent及Python后端经验契合，但限定波兰地区。",
+      "url": "https://jobicy.com/jobs/168009-backend-engineer-trusted-agentic-development-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-08T06:14:20+00:00",
+      "description": "📍 Poland\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Backend Engineer, Trusted Agentic Development, based in Poland, you'll build backend systems that help GitLab engineers trust the software they create with artificial intelligence agents. Agents can generate code and tests in seconds, but passing tests don't always mean the software works as intended. You'll contribute to validation approaches and feedback mechanisms that help agents catch that gap and self-…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer",
+      "title": "Reddit: Senior Machine Learning Engineer",
+      "company": "Reddit",
+      "score": 62,
+      "reason": "端到端ML系统岗位与候选人模型训练到部署经验契合，但侧重推荐/广告大规模系统，非其CV/LLM专长。",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-07T18:33:12+00:00",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with the world’s largest collection of human conversations. From powering personalized recommendations and search to optimizing advertising systems and marketplace dynamics, our ML engineers tackle some of the most interesting and impactful problems in large-scale applied machine learning. We hire Machine Learning Engineers across both our Consumer and Ads organizations, giving you the opportunity to work on a wide range of high-impact problems across the Reddit ecosystem. We are looking for Machine Learning Engineers who are excited to build systems end-to-end, from research and modeling to production deployment, — and who want to help shape the future of discovery, relevance, and monetization at Reddit. If you love working on complex, real-world ML problems at massive scale, this role is for you. What You’ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences across the platform, including: Personalized recommendations, search, and ranking systems that help users discover the most relevant content and communities Intelligent advertising systems including ranking, bidding, measurement, and optimization Content, Ad…"
+    },
+    {
+      "id": "jobicy_159589",
+      "title": "Software Engineer - Edge AI",
+      "company": "Canonical",
+      "score": 62,
+      "reason": "边缘AI推理工程岗，AI/ML与Docker/Linux有重合，但要求Go/C++且偏底层打包。",
+      "url": "https://jobicy.com/jobs/159589-software-engineer-edge-ai",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-08T03:06:09+00:00",
+      "description": "📍 EMEA\nThis is an exciting opportunity for a software engineer passionate about open source software, Linux, edge computing, and AI. Come build a rewarding, meaningful career working with the best and brightest people in technology at Canonical , a growing international software company. Your role will be to help us provide easy-to-deploy, secure, and customizable edge AI solutions, specifically focusing on Inference Snaps. You will work on designing and implementing silicon-optimized application packages for AI/ML inference, targeting devices from embedded systems to powerful gateways. Linux will be at the core of your everyday challenges. In our team we value collaboration, peer reviews, good integration/unit testing, and writing maintainable code. General knowledge and experience with Linux as a developer platform is required. What you’ll do Collaborate proactively with a distributed team Develop and maintain open-source AI/ML inference application packages Debug issues and produce high-quality code to fix them Review code produced by upstream and/or other engineers at Canonical Discuss ideas and collaborate on finding good solutions Experiment with Ubuntu Core and showcase industry-grade Edge AI solutions Secure deployment of AI inference platforms on Linux Build optimized AI solutions for local inferencing on Ubuntu Work from home with global travel 2 to 4 weeks for internal and external events Who you are Proven track record of at least 3 years of professional software development using Go or C++. Experience working on and developing applications for Linux You have interest and experience with a few of the following: Containers (docker, kubernetes) Snap, debian, or RPM packaging Bash scripting CI/CD (GitHub Actions, GitLab CI, etc) Local AI/ML inference frameworks Hardwa…"
+    },
+    {
+      "id": "hn_50802703",
+      "title": "Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python,",
+      "company": "",
+      "score": 60,
+      "reason": "远程合同制匹配Python/AI自动化技能，但信息较模糊且为撮合平台",
+      "url": "https://news.ycombinator.com/item?id=50802703",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-08T00:32:40+00:00",
+      "description": "Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE"
+    }
+  ]
+}
