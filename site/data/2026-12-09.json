@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:48:19.115216+00:00",
+  "count": 6,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587",
+      "title": "Brillio: AI Full stack Developer - R01574587",
+      "company": "Brillio",
+      "score": 78,
+      "reason": "Python/FastAPI/LLM/RAG/Agentic工作流与候选人当前AI应用方向高度重合，仅8年经验要求略高且未明确远程。",
+      "url": "https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-09T09:20:20+00:00",
+      "description": "Headquarters: New York, New York, United States About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as \"Brillians\", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional and talented individuals due to its unwavering emphasis on contemporary, groundbreaking technologies, and exclusive digital projects. Brillio's relentless commitment to providing an exceptional experience to its Brillians and nurturing their full potential consistently garners them the Great Place to Work® certification year after year. Senior Lead Engineer Primary Skills Generative Design Concepts Job requirements Experience Range: 8 years of relevant experience, including practical exposure to enterprise AI application development and generative design concepts Key Responsibilities: Develop robust enterprise AI applications using Python, FastAPI, and large language model APIs, ensuring security and reliability Design and build agentic workflows, retrieval-augmented generation (RAG) pipelines, and seamless enterprise system integrations Implement comprehensive testing strategies, model evaluation processes, and monitoring frameworks to optimize AI performance. Collaborate with architects and business teams to deliver scalable, production-ready AI solutions Conduct code reviews, provide technical mentorship, and ensure adherence to best so…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
+      "title": "Tebra: AI Senior Forward Deployed Engineer",
+      "company": "Tebra",
+      "score": 78,
+      "reason": "AI Agent/自动化落地与候选人LLM/Agent工程经验高度契合，远程友好，但偏内部运营流程改造而非模型工程。",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-09T06:01:33+00:00",
+      "description": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging. About the Role Tebra is building a small, hands-on AI Engineering & Enablement team. As one of our first Forward Deployed Engineers, a senior role, you'll embed with teams across Customer Care, Customer Success, Finance, Sales, Marketing, and Operations to find the work that slows them down, challenge how that work gets done, and redesign it. The right answer might be an AI agent, traditional automation, a simpler process, or no process at all. With a small team, this role focuses on our internal operations, not the AI in our product. The goal is to decouple growth from headcount and build an operation that runs leaner as it gets bigger. We measure success by the financial and operational leverage we create, validated with Finance, not by the number of agents deployed. You'll own engagements end to end with significant autonomy over how you solve problems, from the first conversation with a function's leader to a redesigned process running in production and owned by the function. Which opportunities receive team resources is decided through Tebra's enterprise AI transformation roadmap, so you'll bring your findings and business cases into that prioritization and work within it. You'll report to the Head of AI Engineering & Enablement and work closely with Business Systems, Security, Legal, and Finance. We choose the simplest stack that does the job …"
+    },
+    {
+      "id": "jobicy_168136",
+      "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
+      "company": "SavvyMoney",
+      "score": 72,
+      "reason": "ML/AI平台工程师，涉及模型训练部署、LLM/Agent/RAG与Python，与候选人高度重合，但要求EMEA时区且偏平台架构。",
+      "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-09T04:09:48+00:00",
+      "description": "📍 EMEA,  Europe\nSavvyMoney is a US based leading financial technology company. We provide integrated credit score and personal finance solutions to 1,600 + bank and credit union partners throughout the United States. The SavvyMoney solutions integrate with more than 43 digital banking platforms. SavvyMoney was recently recognized by the San Francisco Business Times and the Silicon Valley Journal as one of the \"Top 25 Places to Work in the San Francisco Bay Area\" and is an Inc. 5000 Fastest Growing Company. Our company is growing and we are looking for Independent Senior Data Engineer Contractors to help support the growth. **This Independent Contractor will work 100% Remotely from your home office in Warsaw, Poland as part of a distributed team in the USA, Canada, Europe and several locations in India. We are growing our team and looking for a Lead ML/AI Platform Engineer . Job Description Overview As a Lead ML/AI Platform Engineer at SavvyMoney, you will own the platform that takes machine learning from experiment to production — training infrastructure, model serving, inference pipelines, and the integration seams with our Java microservices. You will set technical direction for AI/ML across the company alongside our Data Platform Architect, and drive the engineering side of our GenAI/LLM and agent strategy — from retrieval architectures and evaluation harnesses to the guardrails required to run agentic workflows responsibly in a regulated environment. What You'll Do Partner with our Data Platform Architect to set technical direction for AI/ML across the company — architecture, tooling, standards, and build-vs-buy decisions. Own the ML/AI platform: training infrastructure, model serving, inference pipelines, and production integration. Feature engineering, model training, model regis…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences",
+      "title": "Mercury: Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "score": 68,
+      "reason": "LLM驱动的AI产品工程岗与候选人Agent/LLM应用经验契合，但要求1年以上偏初级且限美加远程。",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-09T06:02:04+00:00",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. James Goodfellow, working at Smiths Industries, uncovered the insight that you needed something you have (a card) and something you know (a PIN). Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Like the ATM, Mercury is building technology that pushes forward financial interfaces for the long term. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. It lets users understand their finances and take action in plain language, from asking about cash flow to sending payments, issuing cards, and managing invoices. With the product now in customers' hands, the work is to evolve it, extend its capabilities, and find new ways to leverage LLMs to give Mercury customers a more powerful banking* experience. What You'll Do: Ship new capabilities users love Feel a strong sense of product ownership and actively seek responsibility – help design and ship new Command skills Partner with product and compliance teams to define what \"working correctly\" means for each new capability, then build the tests that prove it Join a small but mighty team of experienced product and AI engineers building the future of Mercury This list is illustrative. Command is a product in motion and priorities will shift as we learn. The right person should be comfortable working in ambiguity, in a scrappy startup environment The Ideal Candidate: Has 1-…"
+    },
+    {
+      "id": "hn_50807923",
+      "title": "Stride | Head of AI | Manchester, UK | Hybrid | Full-time Stride brings together DNA, blood, gut health and wearable dat",
+      "company": "",
+      "score": 62,
+      "reason": "AI Agent/多模型工作流与候选人LLM/Agent经验高度契合，但为英国混合办公且属创始AI负责人偏管理岗，远程友好度低。",
+      "url": "https://news.ycombinator.com/item?id=50807923",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-08T13:24:22+00:00",
+      "description": "Stride | Head of AI | Manchester, UK | Hybrid | Full-time Stride brings together DNA, blood, gut health and wearable data to build a full picture of each person’s biology. A personal AI health agent then turns that picture into daily action. As our founding AI hire, you’ll design and build that agent from scratch: agents, multi-model workflows and evals that link daily signals to deep diagnostics. You’ll work directly with our CEO, CTO and clinical team. We want a builder who has shipped agentic systems and knows when to use a frontier model, an open-weight model or plain code. Apply: https://apply.workable.com/stride-health-1/j/57210414EC"
+    },
+    {
+      "id": "hn_50818380",
+      "title": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https://talentg.io HO",
+      "company": "",
+      "score": 60,
+      "reason": "AI优先全栈岗涉及Agent/MCP与AWS/Docker，与候选人LLM应用及云部署经验契合，但要求Next.js/TypeScript为主且为印度混合办公。",
+      "url": "https://news.ycombinator.com/item?id=50818380",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-09T04:24:25+00:00",
+      "description": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https://talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are, what you have built, your GitHub link and portfolio. TalentGro Global is an edtech company. We help schools, colleges and universities map each learner's strengths and build career-ready skills. We are hiring one Senior Full Stack Developer. You build full features from database to screen, ship AI features (agents, MCP servers) into every product, release with zero downtime, and keep our School, Campus and App portals fast, secure and affordable. Stack: Next.js, React, TypeScript, Node.js, PostgreSQL, Drizzle, Redis, AWS, Cloudflare, Docker, GitHub Actions, Turborepo, Claude Code, Anthropic and OpenAI APIs. 3+ years in edtech, joining within 30 days. 1 opening. HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com"
+    }
+  ]
+}
