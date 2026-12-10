@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:40:56.553925+00:00",
+  "count": 5,
+  "jobs": [
+    {
+      "id": "hn_50838670",
+      "title": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE consid",
+      "company": "",
+      "score": 82,
+      "reason": "应用AI工程师岗，要求LLM/Agent/Python/AWS经验，与候选人AI应用开发方向高度契合，远程需4小时美东重叠。",
+      "url": "https://news.ycombinator.com/item?id=50838670",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-10T14:28:05+00:00",
+      "description": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with guardrails the team trusts, and integrations across our CRM, email, and Google Workspace. Stack: Python and JS/TS (AI writes most of it, you direct and review it), Supabase, Vercel, AWS, OpenAI and Claude. You report to the co-founders, so no layers. We need 2+ years building with LLMs, working tools that real people use, and a strong habit of verifying AI output and managing context. You do not need to hand-write code. To apply, email roman@altfunding.com with your resume, 2 or 3 links to things you built, 3 to 5 sentences on one AI tool or automation you built and who used it, and a link or short screen recording of something you built with AI tools (name the tools). Fintech experience is a bonus, not required. Pay outside the US is adjusted for location and may be a contractor arrangement."
+    },
+    {
+      "id": "jobicy_168266",
+      "title": "Senior GenAI Engineer (UK)",
+      "company": "Pigment",
+      "score": 78,
+      "reason": "GenAI工程师岗，要求LLM与多智能体开发，与候选人AI应用/Agent/RAG方向高度契合，仅限英国。",
+      "url": "https://jobicy.com/jobs/168266-senior-genai-engineer-uk",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-10T04:53:57+00:00",
+      "description": "📍 UK\nJoin Pigment : The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence. In October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running. At Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you. Pigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join our innovative and fast-paced team. In this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you! What you will do : - Work on bleeding edge multi-agents features. This includes the improveme…"
+    },
+    {
+      "id": "jobicy_160308",
+      "title": "Senior AI Developer",
+      "company": "ClickUp",
+      "score": 72,
+      "reason": "高级AI工程师聚焦LLM评估、Agent与后端服务，与候选人LLM/Agent/RAG及FastAPI经验高度契合，但仅限美国远程。",
+      "url": "https://jobicy.com/jobs/160308-senior-ai-developer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-10T03:12:28+00:00",
+      "description": "📍 USA\nAt ClickUp , we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀 We're looking for a highly skilled and experienced Senior AI Engineer to join our ClickUp Engineering team, with a focus on AI evaluations . You'll own how we measure and improve the quality of ClickUp's AI: building the eval systems that tell us how well our AI is performing, the core agent harness, and the AI that performs well on those evals. You'll work on backend systems that make AI-powered capabilities scalable, reliable, and secure, while working hands-on with LLMs to solve real user problems and drive product innovation. Key Responsibilities: Design, build, and own ClickUp's AI evaluation system , including golden datasets, LLM-as-judge and automated scorers, regression detection, and quality tracking across AI features. Build and evolve the core agent harness , and the AI that performs well on those evals, partnering closely with product and engineering to define what \"great\" looks like. Build self-improvement loops where agents modify other agents or prompts, rerun evals, and iterate automatically. Benchmark new models as they're released and own model selection, routing, and fallback strategies across providers (e.g., OpenAI, Anthropic, Google, open-weight), balancing quality, latency, and cost. Architect, design, and implement scalable AI platform services that support the deployment, orchestration, and lifecycle management of LLMs and other AI models. Build and maintain robust APIs and backen…"
+    },
+    {
+      "id": "jobicy_168261",
+      "title": "Senior GenAI Engineer - AI Backbone Community (UK)",
+      "company": "Pigment",
+      "score": 72,
+      "reason": "GenAI/LLM工程岗位与候选人当前LLM/Agent/RAG方向高度契合，但要求资深NLP背景且限英国。",
+      "url": "https://jobicy.com/jobs/168261-senior-genai-engineer-ai-backbone-community-uk",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-10T04:53:44+00:00",
+      "description": "📍 UK\nJoin Pigment : The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence. In October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running. At Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you. Pigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join the team building the foundation behind every Pigment AI agent: agent harness and UI, large-context memory and retrieval, MCP connectors to third-party tools, and model training and evaluation. In this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collab…"
+    },
+    {
+      "id": "jobicy_168297",
+      "title": "Full-Stack Engineer, AI Platform",
+      "company": "Thumbtack",
+      "score": 62,
+      "reason": "AI平台全栈工程师，涉及Agent能力与API集成，与LLM/Agent及Python/JS背景较契合，但需美国工作授权。",
+      "url": "https://jobicy.com/jobs/168297-full-stack-engineer-ai-platform-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-10T10:10:48+00:00",
+      "description": "📍 USA\nThumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urgent repairs, seasonal maintenance and bigger improvements. We help homeowners know which projects to do, when to do them and who to hire from our growing community of 300,000 local service businesses. If making an impact inspires you, join us. Imagine what we’ll build together. About the Business Applications Team The Business Applications org builds and operates the internal systems that keep Thumbtack running at scale: Salesforce-centered workflows, admin tooling, and the integrations that connect teams across the company. We're now expanding that foundation into a broader internal platform for AI-enabled work — shared APIs, reusable integration patterns, and safe, auditable capabilities for business-critical actions. We work directly with the business teams who depend on these systems, turning complex operational needs into software that's easier to run, extend, and automate responsibly. The challenge Agents can already take action inside Thumbtack's internal systems. The harder problem is making that trustworthy: giving business teams a way to configure what agents are allowed to do, review and correct their work, and see clearly what happened and why. Without that, automation stays stuck in pilots. This engineer owns the product surface that turns agent capability into something teams will actually rely on for business-critical work — and the services behind it. What you’ll do Design and build the interfaces business teams use to configure agents, review their work, appr…"
+    }
+  ]
+}
