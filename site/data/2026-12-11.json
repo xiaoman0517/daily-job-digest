@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T15:31:12.216522+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
+      "title": "6sense: Sr. AI Engineer",
+      "company": "6sense",
+      "score": 82,
+      "reason": "Agentic平台、LangGraph编排、Python生产开发与候选人LLM/Agent/RAG方向高度契合，但要求美国PT/ET时区且偏资深。",
+      "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-10T18:33:40+00:00",
+      "description": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in deﬁning the future of our industry-leading technology. 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers. We want 6sense to be the best chapter of your career. Senior AI Engineer, Agentic Platform Location: United States, PT or ET About the Role 6sense has agents and an MCP server in production today, used by real customers. This role takes them further by building more capable agents, strengthening the API and tool layer, and expanding an ecosystem that external agents, clients, and partners can connect to. You'll work across the full path from a customer's agent to 6sense data and actions, including APIs, tools, MCP, orchestration, context, evaluation, and security. 6sense is working to become the default Contextual Intelligence layer for B2B, and agents and MCP are how that context reaches customers, partners, and their AI tools. You'll partner closely with the team building contextual intelligence, write production Python daily, own multi-month projects, support the teams and customers who depend on these systems, and keep the platform current as the agent tooling landscape evolves. What You'll Own Agents and Orchestration Extend LangGraph orchestrators with typed state, conditional routing, subgraphs, checkpo…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/instacart-applied-ai-lead",
+      "title": "Instacart: Applied AI Lead",
+      "company": "Instacart",
+      "score": 68,
+      "reason": "应用AI落地、生产AI系统与候选人AI应用开发方向契合，但Lead级别偏高且偏工程平台而非模型，需美国时区。",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-applied-ai-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-10T18:32:35+00:00",
+      "description": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Instacart's AI Labs and DevX org builds the AI platform and coding tools that engineering runs on in production. This role extends them to the rest of the company, replacing manual workflows with systems built on that platform. As an Applied AI Lead, you will design, build, and ship production AI systems for teams outside engineering, starting with Product, Design, and the roles around them in R&D. You will work directly with the people who do the work today, so that AI sits underneath how those teams work rather than in a handful of assistant experiences beside it. This is a hands-on individual contributor role: you build …"
+    },
+    {
+      "id": "hn_50848540",
+      "title": "SumerSports | Remote (US) | ML Ops Platform Engineer | Full-Time | $170-200K + 15% Bonus | fully paid health care benefi",
+      "company": "",
+      "score": 62,
+      "reason": "ML Ops平台工程师需ML+基础设施经验，与候选人模型训练部署全流程经验较契合，但偏运维且需美国工作授权。",
+      "url": "https://news.ycombinator.com/item?id=50848540",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-11T04:21:05+00:00",
+      "description": "SumerSports | Remote (US) | ML Ops Platform Engineer | Full-Time | $170-200K + 15% Bonus | fully paid health care benefits | Unlimited PTO | US Work Authorization Required - ** No Visa Sponsorship or Transfer support at this time ** SumerSports is a leading American football intelligence technology company that specializes in providing an innovative suite of products for American football fans and NFL clubs. We are a collection of executives, engineers, data scientists, and visionaries from NFL clubs, technology startups, Big Tech, finance, and academia. ML Ops Platform Engineer: strong mid/senior level engineer 4+ years industry experience at both infra/ops/systems AND machine learning OR data science. Apply directly: https://sumersports.com/careers/?jobId=65f3a402-7cba-40ac-aa... and mention \"HackerNews\" in your resume/CV"
+    }
+  ]
+}
