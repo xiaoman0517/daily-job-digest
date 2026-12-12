@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T14:58:41.947965+00:00",
+  "count": 9,
+  "jobs": [
+    {
+      "id": "jobicy_168606",
+      "title": "Fullstack Senior Data Scientist",
+      "company": "Lingaro",
+      "score": 88,
+      "reason": "全栈高级数据科学家岗要求RAG、LangChain/LangGraph、Agent、微调与端到端GenAI应用，与候选人技能高度重合。",
+      "url": "https://jobicy.com/jobs/168606-fullstack-senior-data-scientist",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-12T09:24:01+00:00",
+      "description": "📍 Poland\nGrowth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. What You Will Be Doing: Lead discovery and solution design for GenAI use cases, translating business problems into concrete architectures (LLM decision, RAGs, fine-tuning, agents, guardrails). Build end-to-end GenAI applications: data ingestion, retrieval layer, orchestration (e.g. LangChain/LlamaIndex/LangGraph), API/backend, and simple UI where needed. Design and implement RAG pipelines with vector databases, hybrid search, rerankers, query transformation, and evaluation frameworks for relevance and robustness. Perform model selection, prompting strategies, and fine-tuning (LoRA/QLoRA/SFT) for text, code, and multimodal models, including evaluation and A/B testing. Implement safety, compliance, and governance controls (input/output filters, PII handling, audit logs, human-in-the-loop review where required). Collaborate with data engineers, product owners, and full-stack developers on scalable architectures, SLAs, and integration with existing enterprise systems. Gather technical requirements and estimate planned work. Mentor other data scientists/engineers in GenAI patterns, code quality, and best practices; contribute to internal libraries, templates, and reusable components. Stay current with GenAI landscape (new open and hosted models, agentic frameworks, evaluation techniques) and perform targeted PoCs to validate them. What We're Looking For: 6+ years of ex…"
+    },
+    {
+      "id": "jobicy_168563",
+      "title": "Forward Deployed AI Engineer, Travel Intelligence",
+      "company": "Hopper",
+      "score": 82,
+      "reason": "前部署AI工程师，模型训练评估与生产化高度契合候选人端到端ML与LLM经验，仅需美国驻场。",
+      "url": "https://jobicy.com/jobs/168563-forward-deployed-ai-engineer-travel-intelligence",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-12T05:35:01+00:00",
+      "description": "📍 USA\nAbout the Role Hopper powers travel for some of the world’s largest banks, airlines and travel companies, and our Research team builds travel-specialized models. As a Forward Deployed AI Engineer you take that work into a partner’s environment and make it theirs: building the evaluation with their team, preparing their data, training and evaluating the model, and putting it into production where it delivers measurable results. You work in a small forward-deployed team as the person who leads model training on site, across servicing, loyalty, commerce and more, and you are the bridge between our partners and Research. What would your day-to-day look like Work with a partner’s data and business teams to turn their real tasks into a frozen, held-out benchmark across their priority use cases Define what success means for each task, covering task completion, policy adherence, cost and response time, and build the automated graders with human spot checks Establish baselines so results can be compared fairly Prepare training data inside the partner’s environment through extraction, redaction, deduplication, labelling and train/test splits, using only the data the agreed tasks need Run post-training in partnership with Research, applying modern fine-tuning methods to partner use cases Run training on the partner’s cloud and GPUs, or in an environment they approve, under their security and access rules Design experiments that show partners clearly what drives the results Take models from evaluation into production based on evidence, then monitor quality, latency and cost once they are live Use production results to keep improving the model Present results, method and trade-offs to partner data and technology leaders, and defend them Work closely with Research, feeding back what …"
+    },
+    {
+      "id": "jobicy_168612",
+      "title": "ML / AI Engineer",
+      "company": "Lingaro",
+      "score": 82,
+      "reason": "ML/AI工程师岗要求LLM应用、RAG、Agent工作流与评估体系，与候选人当前AI应用开发方向高度契合。",
+      "url": "https://jobicy.com/jobs/168612-ml-ai-engineer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-12T09:24:45+00:00",
+      "description": "📍 Poland\nGrowth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. What You Will Be Doing Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products. Design and implement production-grade AI systems including LLM-based experiences, retrieval pipelines, tool use, orchestration layers, and agentic workflows. Create human- and machine-executable technical artifacts such as specs, evals, interface definitions, and workflow contracts that improve clarity, speed, and quality of delivery. Define and apply evaluation-driven development loops for AI systems, covering quality, reliability, latency, cost, grounding, and other relevant performance dimensions. Partner with product teams to identify high-value cross-product opportunities, support integration of shared capabilities, and recommend patterns without owning product-specific architecture decisions. Contribute to AI-native engineering practices inside the team through Spec-Driven Development, AI-assisted development workflows, automated testing, and intelligent engineering agents. Apply practical standards and guardrails for AI reliability, observability, governance, security, and responsible production use of AI solutions delivered by the central team. Prototype and validate new technical approaches quickly, turning emerging AI capabilities into scalable building blocks with…"
+    },
+    {
+      "id": "jobicy_168582",
+      "title": "Forward Deployed Engineer, Applied ML and Data",
+      "company": "Hopper",
+      "score": 78,
+      "reason": "端到端ML交付与数据管道经验高度契合，但需驻场美国且偏商业数据工程，远程友好度一般。",
+      "url": "https://jobicy.com/jobs/168582-forward-deployed-engineer-applied-ml-and-data",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-12T05:37:01+00:00",
+      "description": "📍 USA\nAbout the Role The Forward Deployed Engineer embeds with Hopper 's partners, some of the world's largest banks, airlines and travel companies, to bring our AI into their business end to end: getting the data, building and tuning the models, and taking them to production. You will lead data and modelling on site as part of a small forward-deployed team, acting as the bridge between partners and Research. What makes the role distinctive is that the data that matters lives inside partners' own systems, so you make it usable, securely, and turn each deployment into reusable tooling that makes the next partner faster. What would your day-to-day look like Work on site with partner teams to connect to their systems, including on-premise and legacy platforms, and build secure, reliable data feeds. Map messy, inconsistent commercial data from many sources into one clean model. Build and run pipelines for large historical and near-real-time datasets, with monitoring and data quality checks. Meet partners' security, privacy and IT review requirements, taking only the data the product needs. Design, train and evaluate production ML models for a high-volume commercial use case, choosing the right approach and being clear about the trade-offs. Build the evaluation and measurement that show whether the models are good enough, and where they aren't. Build low-latency, high-throughput services that serve the models in production. Design how the system decides what to answer and how, and how it improves from real usage. Own reliability, cost and performance once the system is live. Partner directly with technology and business teams, from first conversations to go-live. Collaborate with Research and Product, feeding back what you learn in the field. Turn each deployment into reusable too…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance",
+      "title": "Instacart: Senior AI Applications Engineer, Finance",
+      "company": "Instacart",
+      "score": 72,
+      "reason": "AI应用工程师岗位与LLM/Agent/RAG方向契合，但偏金融领域且要求美国远程，时区与领域匹配一般",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-11T18:33:30+00:00",
+      "description": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Why this role is on the menu Most finance teams use AI to do the same work a little faster. We want to build what finance never could. Our goal is an AI-native technology and data platform for Instacart finance: trusted data, instant answers, intelligent finance. We are bringing finance's data together in one governed cloud data platform. Once the data is in one trusted place, finance can talk to it, and AI can take on work that used to take days. That is where you come in. You will be the first dedicated AI applications engineer inside Finance. You will sit with the accountants, analysts and systems engineers who run close, billing…"
+    },
+    {
+      "id": "jobicy_161423",
+      "title": "Member of Technical Staff",
+      "company": "3Y Health",
+      "score": 72,
+      "reason": "AI原生平台全栈工程师，端到端交付与AI Agent开发高度契合候选人LLM/Agent经验，远程友好。",
+      "url": "https://jobicy.com/jobs/161423-member-of-technical-staff-3",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-12T03:48:43+00:00",
+      "description": "📍 Argentina\nAbout 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance. We currently serve applied behavior analysis (ABA) therapy practices and are expanding into speech, occupational and physical therapy, and psychiatry. About the role Members of Technical Staff own features end to end. You'll work with the clinicians and operators who use what we build, scope the problem, design and build the solution across the stack, deploy it and follow how it performs in production. Our engineering team is flat, with no sub-teams, so you'll work across the whole platform. We build with AI coding agents every day and expect you to do the same. What you'll do Design and build AI agents and automated workflows for clinic operations, such as insurance benefits verification, prior authorizations, patient intake, claims and clinical documentation Build features for clinicians, patients and families, and our internal operations team, on web and mobile Take ambiguous problems from 0 to 1, working with operators and clinicians to define the problem, write the spec and ship a first version Design the services, data models and APIs behind your features and manage the infrastructure as code Own your services in production: deployments, monitoring and incident response Write evals for model-facing features and track the metrics of the workflows you ship Work with protected health information (PHI) safely, with least-privilege access, no PHI in logs and auditable changes Build and maintain the skills, plugins, M…"
+    },
+    {
+      "id": "hn_50858355",
+      "title": "Global Development Incubator (GDI) | Head of Engineering, Head of Applied AI, Lead Full Stack Engineer | REMOTE (global;",
+      "company": "",
+      "score": 68,
+      "reason": "政府AI应用落地岗位，与候选人政府监测系统+AI交付经验契合，远程全球但偏管理/领导岗需注意。",
+      "url": "https://news.ycombinator.com/item?id=50858355",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-11T19:56:42+00:00",
+      "description": "Global Development Incubator (GDI) | Head of Engineering, Head of Applied AI, Lead Full Stack Engineer | REMOTE (global; London hub preferred) | Full-time GDI is incubating a new initiative, launching Q1 2027, that helps governments in low- and middle-income countries use AI to improve public services. We're building a non-commercial, mostly open-source team that works directly with governments to find high-value problems, build and deploy AI tools, and hand them over. The initiative is co-founded by Shahrukh Wani ( https://www.linkedin.com/in/shahrukhwani/ ) and Oliver Hanney ( https://www.linkedin.com/in/oliver-hanney-114822151/ ), who are joined on the founding leadership team by Joanne Ke Edelman ( https://www.linkedin.com/in/jkedelman/ ) and Laura Gilbert ( https://www.linkedin.com/in/dr-laura-gilbert/ ). We're looking for people who have shipped production AI systems and want to use that for public good: hands-on engineers for the engineering roles, and for Head of Applied AI, someone who can turn government problems into AI tools that actually get adopted. No visa sponsorship. Up to 20% travel. Head of Engineering: https://jobs.ashbyhq.com/GDI/96aae89c-4214-46e6-b5c5-624ec67... Head of Applied AI: https://jobs.ashbyhq.com/GDI/9d3c297a-f042-4fb3-a4a4-c6fb0de... Lead Full Stack Engineer: https://jobs.ashbyhq.com/GDI/1290f83e-3e24-4983-8ed2-fee50a1..."
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech",
+      "title": "Fluent, LLC: Senior MLOps Engineer (AdTech)",
+      "company": "Fluent, LLC",
+      "score": 62,
+      "reason": "MLOps与Python/AWS/模型部署经验高度相关，但要求Databricks/PySpark且限加拿大，时区与地域有约束。",
+      "url": "https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-11T21:20:24+00:00",
+      "description": "Headquarters: Toronto, Ontario, Canada We are seeking a Senior MLOps Engineer based in Canada to join our data and machine learning team. This role will co-own MLOps practices at Fluent Media and establish standards for model deployment, serving, scaling and infrastructure efficiency. Working with ML scientists, Data Engineering and Product, this engineer will ensure models support accurate ad selection through reliable production systems at an optimal cost to serve. What You’ll Do Partner with ML scientists to operationalize models in Databricks and AWS. Build, monitor and optimize automated pipelines for training, testing and deployment. Establish standards for model versioning, automated testing, release controls and performance monitoring. Design and scale model-serving infrastructure to meet latency, reliability and cost requirements. Lead investigations and resolve complex production issues across the ML lifecycle. Document repeatable workflows, review designs and code, and mentor colleagues in MLOps best practices. Create and maintain dashboards to track model performance, reliability and infrastructure cost. Requirements Strong experience with Databricks (preferred) and AWS-based ML workflows. Proficiency with Python, SQL, PySpark and related ML and data engineering tools. Experience with ML lifecycle management tools such as MLflow and Delta Live Tables. Proven ownership of architecture and operations for real-time, low-latency relevance models and serving endpoints. Hands-on experience with CI/CD, automated testing and monitoring systems. Ability to independently resolve production challenges and collaborate with ML scientists, engineers and Product. Experience reviewing pull requests, establishing engineering standards and mentoring colleagues. Nice-to-Haves …"
+    },
+    {
+      "id": "jobicy_168605",
+      "title": "Fullstack Python Developer",
+      "company": "Lingaro",
+      "score": 62,
+      "reason": "Python后端+FastAPI+Docker与候选人技能重合，但要求Azure/K8s及波兰现场，远程友好度低且偏纯后端。",
+      "url": "https://jobicy.com/jobs/168605-fullstack-python-developer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-12T09:23:59+00:00",
+      "description": "📍 Poland\nGrowth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. What you'll be doing Design, develop, and maintain backend services using Python. Build and optimize RESTful APIs and microservices. Work with Microsoft Azure (priority) or GCP to design, deploy, and manage cloud solutions. Implement CI/CD pipelines and automated testing workflows. Work with Docker and Kubernetes in production environments. Collaborate in an Agile/Scrum team and participate in code reviews, planning, and architecture discussions. Optionally contribute to frontend development using JavaScript/TypeScript, HTML, CSS, and frameworks such as React or Angular. What we're looking for Strong commercial experience in Python backend development at Lead or Senior level. Hands-on experience with Microsoft Azure (preferred), including designing, deploying, and maintaining cloud-based solutions. Experience with GCP is also acceptable. Proven experience with backend frameworks such as FastAPI and/or Django. Experience designing and building RESTful APIs, GraphQL APIs, and microservices. Basic knowledge of modern front-end technologies, particularly JavaScript/TypeScript, HTML, CSS, and frameworks such as React or Angular. Solid understanding of cloud architecture patterns, scalability, system reliability, and performance optimization. Practical experience with Docker and Kubernetes in production environments. Solid knowledge of CI/CD pipelines, automated testing…"
+    }
+  ]
+}
