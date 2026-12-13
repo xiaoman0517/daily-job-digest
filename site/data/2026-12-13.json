@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T13:42:11.171370+00:00",
+  "count": 6,
+  "jobs": [
+    {
+      "id": "jobicy_161586",
+      "title": "Lead AI Engineer",
+      "company": "Fever",
+      "score": 72,
+      "reason": "Lead AI工程师负责公司AI转型与落地，与LLM/Agent及端到端AI交付经验高度契合，但含50%领导职责且限西班牙。",
+      "url": "https://jobicy.com/jobs/161586-lead-ai-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-13T03:30:44+00:00",
+      "description": "📍 Spain\nHey there! We’re Fever , the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. The Role We're looking for a Lead AI Engineer to drive Fever's company-wide AI transformation. This is a powerful 50% leadership, 50% hands-on building role designed for someone who sits right at the intersection of human operations and advanced AI engineering. We are not looking for a theoretical manager who focus on KPIs, nor a developer who only wants to code in isolation. We need a hybrid leader. Half of your time will be spent interacting with stakeholders across business domains (Operations, Creative, Support), shadowing them to understand their manual workflows, and identifying where AI can genuinely give them their time back. The other half will be spent in the trenches: designing the technical architecture, writing produc…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde",
+      "title": "Databricks: Forward Deployed Engineer (FDE)",
+      "company": "Databricks",
+      "score": 62,
+      "reason": "FDE端到端数据与AI交付与候选人端到端模型落地经验契合，但需Databricks生态且限印度时区",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-12T18:31:05+00:00",
+      "description": "Headquarters: Remote - India P-1619 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. Impact you will have : Own the Architecture : Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Production Solution Delivery : Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact : Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower…"
+    },
+    {
+      "id": "jobicy_161642",
+      "title": "Forward Deployed Engineer",
+      "company": "Nearform",
+      "score": 62,
+      "reason": "Agentic平台与Python/LangGraph高度契合，但要求8年以上经验且需驻意大利并频繁出差，经验层级与地域不符。",
+      "url": "https://jobicy.com/jobs/161642-forward-deployed-engineer-10",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-13T03:31:49+00:00",
+      "description": "📍 Italy\nThis is a full-time, permanent opportunity for candidates based in Italy. This position also requires frequent travel to client sites within Europe , with travel expenses covered by the company . About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver enduring impact. Our deep expertise in solving the world’s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough products and modernise legacy systems by unleashing the power of AI. Today, our team of 500 experts in 20+ countries is trusted by leading enterprises, including Lululemon, Puma, Sun Life, Starbucks, Travelex, Virgin Media 02, and Walmart. About the role As a Forward Deployed Engineer, you will help build, implement, and deploy agentic platforms within client environments. Your role will focus on building and deploying scalable AI-driven solutions, enabling organisations to operationalise LLM-powered agents across products, processes, and teams. You will work closely with client stakeholders, technical leaders, and delivery teams to build, and roll out agentic capabilities that integrate seamlessly with existing enterprise systems and frameworks. What we are looking for in this person: Significant experience delivering at a Senior Engineer level. Our Seniors typically have at least 8 years of commercial experience. Experience designing and building agentic platforms using Python and modern AI frameworks. Architect LLM orchestration using frameworks such as LangGra…"
+    },
+    {
+      "id": "jobicy_161682",
+      "title": "Tech Lead - React & Python",
+      "company": "Nearform",
+      "score": 62,
+      "reason": "Tech Lead要求React与Python，候选人Python/FastAPI/JS有重合且远程友好，但偏前端全栈领导岗且需美国工作授权与出差。",
+      "url": "https://jobicy.com/jobs/161682-tech-lead-react-python",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-13T03:32:45+00:00",
+      "description": "📍 USA\nTech Lead (Perm, USA, Remote + Travel) This is a full-time, permanent opportunity for candidates based in the United States and authorized to work without sponsorship. Please note that visa sponsorship is not available for this role. This position also requires traveling to client sites within the U.S. , with travel expenses covered by the company . About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver enduring impact. Our deep expertise in solving the world’s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough products and modernise legacy systems by unleashing the power of AI. Today, our team of 500 experts in 20+ countries is trusted by leading enterprises including Lululemon, Puma, Sun Life, Starbucks, Travelex, Virgin Media 02, and Walmart. As part of our Engineering function, you will work closely with clients to translate complex business requirements into innovative digital products. Whether you are a Senior Engineer, Tech Lead, or DevOps Engineer, you will collaborate with distributed teams, leveraging cutting-edge technologies to build secure, high-performance applications. Our Nearform engineers are known for building high quality, scalable solutions that solve real world problems. About the Technical Lead Role: As a Technical Lead at Nearform, you will be responsible for leading and guiding development teams while working directly with clients to translate business and technical requirements into impactful…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1",
+      "title": "Twilio: Machine Learning Engineer L3",
+      "company": "Twilio",
+      "score": 62,
+      "reason": "ML/AI Ops与LLM工作负载管理契合候选人LLM工程经验，但限美国且偏平台基建。",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-12T18:33:01+00:00",
+      "description": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer About the job This position is needed to build foundational AI/ML capabilities and common platform tooling that power intelligent engagement experiences across Twilio. You will influence the design and evolution of our company-wide ML/AI Ops foundation, ensuring every AI capability incorporates rigorous offline and online evals to maintain exceptionally high quality. You will drive improvements to managing LLM workloads across the company, while ensuring easy and compliant access to data for AI/ML exploration and product development. This role requires a builder mindset to bridge theoretical research, production-grade experimentation, and scalable, enterprise-quality software. Responsibilities In this r…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l2",
+      "title": "Twilio: Machine Learning Engineer L2",
+      "company": "Twilio",
+      "score": 60,
+      "reason": "ML工程师L2与候选人AI/LLM经验较契合，但限美国且偏MLOps平台方向。",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l2?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-12T18:32:58+00:00",
+      "description": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer. About the job This position is needed to build foundational AI/ML capabilities and common platform tooling that power intelligent engagement experiences across Twilio. You will influence the design and evolution of our company-wide ML/AI Ops foundation, ensuring every AI capability incorporates rigorous offline and online evals to maintain exceptionally high quality. You will drive improvements to managing LLM workloads across the company, while ensuring easy and compliant access to data for AI/ML exploration and product development. This role requires a builder mindset to bridge theoretical research, production-grade experimentation, and scalable, enterprise-quality software. Responsibilities In this …"
+    }
+  ]
+}
