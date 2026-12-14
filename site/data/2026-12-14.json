@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:39:15.522515+00:00",
+  "count": 9,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
+      "title": "Reddit: Senior Software Engineer, Agentic Ads Experience",
+      "company": "Reddit",
+      "score": 78,
+      "reason": "岗位聚焦生成式AI/Agent应用开发，与候选人LLM/Agent/RAG工程方向高度契合，但要求美国远程且偏广告产品全栈，时区与领域有一定门槛。",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-13T18:31:14+00:00",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how advertisers plan, build, launch, measure, and optimize campaigns. The Agentic Ads Experience team is building the next generation of advertiser-facing interfaces: campaign assistants, creative and ad copy generation, one-click campaign creation, audience discovery, conversational analytics, and optimization recommendations. This is a unique opportunity to join a fast-moving team shipping generative AI/agentic systems into a high-growth Ads product, where every launch has direct advertiser and revenue impact. Role Description As a Senior Software Engineer on the Agentic Ads Experience team, you will design, build, and ship AI-powered product experiences that change how advertisers work with Reddit Ads Platform. You will own features end-to-end: framing the problem, choosing the right combination of software, LLM calls, tools, orchestration, and guardrails, and driving them through rollout, measurement, and refinement. The ideal candidate is a strong product-focused software engineer with hands-on generative AI application experience, who has an opinionated point of view on where agents, workflows, skills, and retrieval belong, and who cares deeply about shipping reliable systems that adver…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform",
+      "title": "Reddit: Senior Software Engineer, AI & Science Platform",
+      "company": "Reddit",
+      "score": 78,
+      "reason": "AI与科学平台高级软件工程师，涉及Agent/LLM工具与评测，与候选人AI应用开发方向高度契合，远程友好但限美国。",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-13T18:31:19+00:00",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our doors are open for you to come into the office as often as you'd like. Don't live near one of our offices? No worries: You can apply to work remotely in any country in which we have a physical presence Reddit brings people together around their interests, questions, and experiences. Our communities create rich and complex data, and we build tools that help people turn that data into reliable understanding. The Data Science Platform team develops Rosso, Reddit’s analytics agent, and the shared tools that support analytical and scientific work across the company. We are looking for software engineers who enjoy building AI systems that people can depend on: useful workflows, clear interfaces, thoughtful evals, and software that improves through production experience. In this role, you will own a substantial part of our agent and scientific-tooling platform. You will design and ship capabilities, maintain and improve existing systems, and work with applied scientists and data scientists to make advanced analysis accessible. You will remain close to the code and to the people using it, from an initial prototype through rollout, operation, and ongoing refinement. Responsibilities Build, mai…"
+    },
+    {
+      "id": "jobicy_168878",
+      "title": "Research Engineer",
+      "company": "Helm.ai",
+      "score": 78,
+      "reason": "Helm.ai研究工程师岗要求PyTorch、计算机视觉与深度学习，与候选人CV模型研发经验高度匹配，薪资透明。",
+      "url": "https://jobicy.com/jobs/168878-research-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-14T08:25:12+00:00",
+      "description": "📍 USA\nYou will: You will work collaboratively to improve our models and iterate on novel research directions, sometimes in just days. We're looking for talented engineers who'd enjoy applying their skills to deeply complex and novel AI problems. Here, you will: Apply and extend the Helm proprietary algorithmic toolkit for unsupervised learning and perception problems at scale Carefully execute development and maintenance of tools used for deep learning experiments designed to provide new functionality for customers or address relevant corner cases in the system as a whole Work closely with software and autonomous vehicle engineers to deploy algorithms on internal and customer vehicle platforms You have: A sense of practical optimism: not all experiments are successful, but the ones that are more than make up for it! Comfort operating in a fast-paced environment to deliver customer projects Introspection, thoughtfulness, and detail-orientation Experience working with neural networks, Tensorflow and/or PyTorch Fluency in Python and working knowledge of C/C++ programing A strong interest in unsupervised learning, computer vision, and/or the autonomous vehicle industry Master’s or Ph.D. in a related field and/or 5+ years of experience in a related field The pay range for this position is estimated to fall in the base range of approximately $150,000 and $250,000. Base compensation for this position will vary based on location, qualifications, and relevant experience. The offered base salary may be above or below this range and compensation for the position may include additional compensation in the form of equity or a bonus/commission. We offer: Competitive health insurance options 401K plan management Free lunch and fully-stocked kitchen in our South Bay office Additional perks: …"
+    },
+    {
+      "id": "jobicy_168895",
+      "title": "Machine Learning Engineer",
+      "company": "Helm.ai",
+      "score": 72,
+      "reason": "ML工程师岗要求Python、计算机视觉与深度学习经验，与候选人CV工程化背景高度重合，薪资透明，但偏研究运营支持。",
+      "url": "https://jobicy.com/jobs/168895-machine-learning-engineer-10",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-14T08:27:04+00:00",
+      "description": "📍 USA\nYou will collaborate with researchers to perform research operations using existing infrastructure. You will use your judgment in complex scenarios and help apply standard techniques to a wide variety of technical problems. Specifically, you will: Characterize neural network quality, failure modes, and edge cases based on research data Maintain awareness of current trends in relevant areas of research and technology Coordinate with researchers and accurately convey status of experiments Manage a large number of concurrent experiments and make accurate time estimates with respect to deadlines Review experimental results and suggest theoretical or process improvements for future iterations Write technical reports indicating qualitative and quantitative results to external parties You have: A sense of practical optimism: not all experiments are successful, but the ones that are more than make up for it! Proficiency in Python Proven ability to thrive in fast-paced environment Ability to communicate complex technical concepts to colleagues and a variety of audience Introspection, thoughtfulness, and detail-orientation The following are a plus, but not required: Master’s or Ph.D. in a related field and/or 5+ years of experience in a directly related field Experience reading research papers and implementing the techniques therein Computer vision and deep learning experience The pay range for this position is estimated to fall in the base range of approximately $150,000 and $250,000. Base compensation for this position will vary based on location, qualifications, and relevant experience. The offered base salary may be above or below this range and compensation for the position may include additional compensation in the form of equity or a bonus/commission. We offer: Competitive…"
+    },
+    {
+      "id": "jobicy_161917",
+      "title": "AI/ML Engineer — Generative AI Mission Systems",
+      "company": "Rackner",
+      "score": 68,
+      "reason": "生成式AI/LLM/RAG/Agent岗位与候选人当前方向高度契合，主要远程但需美国DoD安全许可，是主要障碍。",
+      "url": "https://jobicy.com/jobs/161917-ai-ml-engineer-generative-ai-mission-systems",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-14T03:22:08+00:00",
+      "description": "📍 USA\nAI/ML Engineer — Generative AI Mission Systems Location: Mainly remote within the United States, with onsite collaboration in Laurel, Maryland, typically one day approximately every six weeks for team-wide sprint planning. Clearance: Active final DoD Secret clearance required This position supports a pending contract opportunity and is contingent upon contract award, with an anticipated start in November 2026. Build Applied AI for Secure Mission Software Help turn generative-AI concepts into dependable capabilities used within secure mission-planning and decision-support software. At Rackner , you will integrate large language models, retrieval-augmented generation, agentic AI, prompt-engineering workflows, and inference pipelines into an established software application supporting a high-impact national-security mission. You will work across AI, software engineering, cybersecurity, DevSecOps, and customer technical teams to move capabilities beyond standalone demonstrations and into practical application workflows. This role offers the opportunity to deepen your applied-AI experience, influence how emerging capabilities are designed and evaluated, and contribute to software where reliability, security, and mission usefulness matter. This is a primarily remote role within the United States. Work will be performed using customer-provided systems, with virtual collaboration across the engineering team. Any classified work will be completed onsite at the customer location. What You’ll Do Design, develop, test, and integrate AI-enabled software capabilities. Build and integrate LLM-enabled capabilities into secure application workflows. Develop or integrate retrieval-augmented generation capabilities. Develop and support agentic-AI components and multi-step workflows. Desig…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde",
+      "title": "Databricks: Senior Forward Deployed Engineer (Sr FDE)",
+      "company": "Databricks",
+      "score": 68,
+      "reason": "端到端数据与AI系统交付、ML模型集成与候选人端到端AI交付经验匹配，但岗位限印度远程且偏客户驻场型FDE，地域与角色形态不完全契合。",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-13T18:30:48+00:00",
+      "description": "Headquarters: Remote - India P-1620 As a Senior Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally with engineering, product, and developer relations to shape long-term strategic priorities and initiatives. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. The impact you will have: Own the Architecture : Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices Production Solution Delivery : Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact : Guide strategic customers in implementing transformational big data projects, including end-to-end design, build, and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Emp…"
+    },
+    {
+      "id": "jobicy_162075",
+      "title": "Forward Deployed AI Solutions Architect",
+      "company": "Qventus",
+      "score": 68,
+      "reason": "AI解决方案架构师岗位与候选人AI/LLM工程及端到端交付经验较契合，但要求带领5人团队驻场客户，偏管理且需美国现场，远程友好度低。",
+      "url": "https://jobicy.com/jobs/162075-forward-deployed-ai-solutions-architect",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-14T03:23:27+00:00",
+      "description": "📍 USA\nOn this journey for over 12 years, Qventus is leading the transformation of healthcare. We enable hospitals to focus on what matters most: patient care. Our innovative solutions harness the power of machine learning, generative AI, and behavioral science to deliver exceptional outcomes and empower care teams to anticipate and resolve issues before they arise. Our success in rapid scale across the globe is backed by some of the world's leading investors. At Qventus, you will have the opportunity to work with an exceptional, mission-driven team across the globe, and the ability to directly impact the lives of patients. We’re inspired to work with healthcare leaders on our founding vision and unlock world-class medicine through world-class operations. #LI-MB1 On this journey for over 12 years, Qventus is leading the transformation of healthcare. We enable hospitals to focus on what matters most: patient care. Our innovative solutions harness the power of machine learning, generative AI, and behavioral science to deliver exceptional outcomes and empower care teams to anticipate and resolve issues before they arise. Our success in rapid scale across the globe is backed by some of the world's leading investors. At Qventus, you will have the opportunity to work with an exceptional, mission-driven team across the globe, and the ability to directly impact the lives of patients. We’re inspired to work with healthcare leaders on our founding vision and unlock world-class medicine through world-class operations. About the Role We’re looking for an experienced forward-deployed Forward Deployed AI Solutions Architect to join our AI Platform Partnership team. In this role, you will lead a five-person team forward-deployed to a client site. In this role, you’ll apply problem solving ab…"
+    },
+    {
+      "id": "jobicy_168887",
+      "title": "Senior Software Engineer",
+      "company": "Helm.ai",
+      "score": 68,
+      "reason": "Helm.ai高级软件工程师岗涉及ML工作流、训练部署与云基础设施，与候选人端到端模型交付和AWS/Docker经验契合。",
+      "url": "https://jobicy.com/jobs/168887-senior-software-engineer-37",
+      "source": "Jobicy",
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "posted_at": "2026-12-14T08:26:09+00:00",
+      "description": "📍 USA\nWe help make autonomous technologies more efficient, safer, and accessible. Helm.ai builds AI software for autonomous driving and robotics. Our Deep Teaching™ methodology is uniquely data and capital efficient, allowing us to surpass traditional approaches. Our unsupervised learning software can train neural networks without the need for human annotation or simulation and is hardware-agnostic. We work with some of the world's largest automotive manufacturers and we've raised over $100M from Honda, Goodyear Ventures, Mando, and others to help us scale. Our team is made up of people with a diverse set of experiences in software and academia. We work together towards one common goal: to integrate the software you'll help us build into hundreds of millions of vehicles. We're looking for a Senior Software Engineer to join our growing team! At Helm.ai , expect a fast-paced environment; you will have significant influence over the company's business and the pace of technical innovation. You will work on cutting-edge technologies, solve complex engineering challenges, and contribute directly to shaping our products and the overall direction of the company. We need people who are organized, able to think on their feet, and can find creative solutions to challenging problems. You will: Work closely with research engineers to develop productionized ML workflows Develop and iterate on platform infrastructure for training, validating, and deploying neural networks Deploy cloud infrastructure and build distributed data-processing pipelines Develop on an in-house multi-tenant data lake ecosystem supporting the entire lifecycle of machine learning operations Build internal APIs to serve data, trigger workflows, enforce business logic, etc. Build CI/CD process and other internal tools t…"
+    },
+    {
+      "id": "jobicy_161936",
+      "title": "AI Scientist (LATAM)",
+      "company": "TRM Labs",
+      "score": 62,
+      "reason": "AI Scientist岗位涉及LLM微调与AI Agent构建，与候选人当前LLM/Agent/RAG方向高度契合，但区块链数据领域需适应。",
+      "url": "https://jobicy.com/jobs/161936-ai-scientist-latam",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-14T03:22:29+00:00",
+      "description": "📍 LATAM\nBuild a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM Labs provides AI-powered intelligence solutions, including our AI investigations platform Ardence, that help public and private sector agencies investigate and disrupt crime and global security threats. At TRM, you'll join a mission-driven, fast-paced team made up of experts in law enforcement, data science, engineering, and financial intelligence, tackling complex global challenges daily. As an AI Scientist on our new AI Research team, you will build the models and agents behind the intelligence that powers TRM's products. Part of that is training foundation models on blockchain data, one of our most differentiated data layers, and part is building autonomous AI agents that generate intelligence at a scale hand-built heuristics cannot reach. You'll work on Intel Cortex and other ambitious, cross-cutting ideas, with a broad view across intelligence rather than a single risk category. This is pioneering work that does not exist elsewhere in our industry, and it directly drives customer outcomes, from seizing illicit funds to disrupting criminal networks. The impact you'll have here: Train ML models on blockchain data , including foundation models, and take them from research to production. Build AI agents (and fine-tune LLMs where it helps) so the intelligence underneath TRM's products is generated by models and agents, not only hand-built heuristics. Find new ways to generate net new intelligence , …"
+    }
+  ]
+}
