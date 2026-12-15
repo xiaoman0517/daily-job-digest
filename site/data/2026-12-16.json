@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T19:44:01.433314+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "id": "jobicy_169229",
+      "title": "Fuse - AI Engineer, People Operations",
+      "company": "Silver.dev",
+      "score": 72,
+      "reason": "AI Engineer岗聚焦Agent/自动化/API集成，与候选人LLM/Agent工程方向高度契合，远程LATAM时区要求需确认。",
+      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-15T13:44:34+00:00",
+      "description": "📍 LATAM\nAbout Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City, we partner with US finance companies, credit unions, and banks to transform their lending operations. Our remote-first team spans the Americas, with hubs in Colombia and Argentina. We are united by one mission: to redefine the lending experience through intelligent automation and an exceptional borrower journey. Location: Remote — LATAM Contract: Full-time (B2B contractor) Team: People Operations Reports to: Head of People Operations Build the AI agents, automations and integrations that run People Operations at Fuse, so a small team can hire, onboard and grow our people as fast as the company grows. The Role People Operations makes sure every team at Fuse has the right person at the right time, and that each new person gets up to speed fast. Today that work runs across several platforms: Pipol for hiring, Fuse Academy for onboarding, and our platforms for performance, events and time off. Your job is to turn them into one AI-driven system. You design the agents, connect the platforms through APIs and MCP, and decide how much of the work runs on its own. You own how well those agents perform, not only whether they run. This is an AI engineering role, embedded in People Operations. You do not run interviews, fill vacancies, organize events or build Fuse's core product. The People team and the hiring managers make the decisions about people; you make sure the system gives them everything they need and that the process runs without manual work. What You Will Own The People platforms. Pipol, Fuse Academy and the performance, events and time-off platforms work as one system, with clear da…"
+    },
+    {
+      "id": "hn_50905278",
+      "title": "Starloom AI | Founding Backend Engineer (Go), Founding AI Engineer | REMOTE (worldwide) | Equity now, salary + equity af",
+      "company": "",
+      "score": 68,
+      "reason": "全球远程的Founding AI Engineer方向与LLM/Agent工程高度相关，但需Go后端能力且为早期股权制、工时不稳定。",
+      "url": "https://news.ycombinator.com/item?id=50905278",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-15T14:24:12+00:00",
+      "description": "Starloom AI | Founding Backend Engineer (Go), Founding AI Engineer | REMOTE (worldwide) | Equity now, salary + equity after funding Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration breaks silently: records go missing, get written twice, or land wrong in the books. Starloom catches the break, holds the affected records, proposes a repair, and once a person approves, writes everything exactly once. The AI only ever sees protected tokens, never raw customer data. The first piece already works on real Stripe sandbox payments: missed payments recovered, a field rename caught and repaired, zero duplicates. We're pre-seed and raising now. Founding Backend Engineer (Go): build the core engine: event ingestion, exactly-once writes, replay, connectors to payment and accounting APIs. Temporal, distributed systems or payments experience especially relevant. Founding AI Engineer: build the repair agent: proposes fixes from tokenized data, tested before anything ships, every action audited and approved by a person. Compensation: 2-5% equity (4-year vesting, 1-year cliff), 15-25 hrs/week until the round closes; then full-time with salary plus equity. Apply (5 minutes): https://starloomai.com/careers"
+    }
+  ]
+}
