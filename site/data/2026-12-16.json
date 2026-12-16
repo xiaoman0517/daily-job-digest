@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T19:44:01.433314+00:00",
-  "count": 2,
+  "generated_at": "2026-12-16T11:50:42.692810+00:00",
+  "count": 4,
   "jobs": [
     {
       "id": "jobicy_169229",
@@ -28,6 +28,30 @@
       "tags": [],
       "posted_at": "2026-12-15T14:24:12+00:00",
       "description": "Starloom AI | Founding Backend Engineer (Go), Founding AI Engineer | REMOTE (worldwide) | Equity now, salary + equity after funding Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration breaks silently: records go missing, get written twice, or land wrong in the books. Starloom catches the break, holds the affected records, proposes a repair, and once a person approves, writes everything exactly once. The AI only ever sees protected tokens, never raw customer data. The first piece already works on real Stripe sandbox payments: missed payments recovered, a field rename caught and repaired, zero duplicates. We're pre-seed and raising now. Founding Backend Engineer (Go): build the core engine: event ingestion, exactly-once writes, replay, connectors to payment and accounting APIs. Temporal, distributed systems or payments experience especially relevant. Founding AI Engineer: build the repair agent: proposes fixes from tokenized data, tested before anything ships, every action audited and approved by a person. Compensation: 2-5% equity (4-year vesting, 1-year cliff), 15-25 hrs/week until the round closes; then full-time with salary plus equity. Apply (5 minutes): https://starloomai.com/careers"
+    },
+    {
+      "id": "hn_50904448",
+      "title": "aboutGolf | Senior Software & Systems Engineer | Full-time | [Location / Remote Policy] | https://www.aboutgolf.com I'm ",
+      "company": "",
+      "score": 62,
+      "reason": "岗位涉及计算机视觉、AI、云与前后端，与候选人CV工程化及Python/AWS背景部分重合，但主力技术栈为C#/.NET/TypeScript且偏硬件集成，远程政策未明确。",
+      "url": "https://news.ycombinator.com/item?id=50904448",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-15T13:17:07+00:00",
+      "description": "aboutGolf | Senior Software & Systems Engineer | Full-time | [Location / Remote Policy] | https://www.aboutgolf.com I'm the Senior Director of Engineering at aboutGolf, and we're looking to add another strong engineering generalist to our team. We build commercial golf simulators and the software ecosystem that powers them. Our technology spans gaming, cloud applications, computer vision, connected hardware and real-time simulation. We're looking for someone who is comfortable working across: - Front-end and back-end development - C#, .NET, JavaScript and TypeScript - Azure infrastructure and CI/CD - Windows and Linux systems - Hardware integration, cameras, sensors and networking - APIs, databases and distributed systems We're also expanding our work with Unreal Engine, Unity, computer vision and AI. You don't need to be an expert in everything. We're more interested in someone who is technically curious, resourceful, enjoys solving unfamiliar problems and can independently take ownership of projects. We're a relatively small engineering team with a large technology footprint. You won't be pigeonholed into working on one component of one application. Golf experience is not required. If this sounds interesting, email me directly at [your email address]. I'd love to hear about something interesting you've built or a particularly challenging technical problem you've solved. No recruiters, please. Apply: https://aboutgolf.jobspage.co/SWhComR2-senior-software-syste..."
+    },
+    {
+      "id": "hn_50916734",
+      "title": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluat",
+      "company": "",
+      "score": 62,
+      "reason": "AI 项目软件工程师，Python/JS 熟练即可、远程灵活，但为 10-30 小时合同制且偏代码评审，层级略低于候选人。",
+      "url": "https://news.ycombinator.com/item?id=50916734",
+      "source": "HN-WhoIsHiring",
+      "tags": [],
+      "posted_at": "2026-12-16T08:54:22+00:00",
+      "description": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend, and other software engineering backgrounds. Strong proficiency in Python, JavaScript, TypeScript, Go, Rust, Java, C++, or other programming languages is welcome. 3+ years of professional software development experience required. No prior AI or machine learning experience is necessary. Remote, flexible schedule, approximately 10–30 hours/week depending on project availability. Independent contractor engagement. Apply: Send your resume or LinkedIn profile and GitHub/portfolio (if available) to contact@oseanlabs.com. https://oseanlabs.com"
     }
   ]
 }
