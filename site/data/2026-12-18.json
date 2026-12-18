@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:42:40.652848+00:00",
+  "count": 5,
+  "jobs": [
+    {
+      "id": "jobicy_162984",
+      "title": "Senior AI Engineer",
+      "company": "Inato",
+      "score": 82,
+      "reason": "Senior AI Engineer岗位要求RAG、Agent、多模态模型编排，与候选人LLM/Agent/RAG及CV工程化背景高度重合，但岗位位于法国，远程友好度存疑。",
+      "url": "https://jobicy.com/jobs/162984-senior-ai-engineer-10",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-18T02:30:46+00:00",
+      "description": "📍 France\nWho We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical breakthroughs to patients. Leading companies and over 5,500 research sites rely on Inato to increase patient access, improve representation in trials, and deliver life-changing treatments to patients faster. Drug development is a challenging, intellectually complex, and rewarding endeavor. We are a growing team of passionate pharmaceutical experts, software and AI engineers, professional services members, and many more—all bringing their unique perspectives to solve the challenges facing clinical research. Inato is a recipient of Fast Company’s Most Innovative Companies, Fierce Healthcare’s Fierce 15, and Built In's Best Places to Work 2025 and 2026. 🧑‍💻 The Role We are looking for a dedicated and creative AI Engineer to join our team. As an essential contributor to our mission of transforming healthcare, you'll play a leading role in building AI-driven solutions that directly influence clinical research and, ultimately, improve patient care. We’ve already deployed multiple AI use cases in production, and your skills will be crucial in pushing the boundaries of healthcare AI. 💊 Responsibilities In this role, you'll take on complex challenges that will stretch your abilities and creativity: Choose and orchestrate the right models to process and analyze multimodal data Design and implement cutting-edge RAG techniques to efficiently handle large medical documents and patient histories Build agentic systems to revolutionize key aspects of drug development such as patient recruit…"
+    },
+    {
+      "id": "jobicy_150765",
+      "title": "AI Mentor (Independent Contractor) - Business Leader Programs",
+      "company": "Udacity",
+      "score": 72,
+      "reason": "AI导师岗位要求AI生产环境实战经验，与候选人LLM/Agent/RAG及模型交付背景高度契合，但偏教学且限美国时区。",
+      "url": "https://jobicy.com/jobs/150765-ai-mentor-independent-contractor-business-leader-programs",
+      "source": "Jobicy",
+      "tags": [
+        "Education & E-learning"
+      ],
+      "posted_at": "2026-12-18T02:28:32+00:00",
+      "description": "📍 USA\nAbout Us Udacity is now an Accenture company, and exciting things are happening! 🚀 We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical training in fields such as Artificial Intelligence, Machine Learning, Data Science, Autonomous Systems, Cloud Computing and more. Our rapidly growing global organization is revolutionizing how the enterprise market bridges the talent shortage and skills gaps during their digital transformation journey. In our mission toward powering careers through tech education, we are doubling down on the support that we offer to our students. As a part of this, we are looking for experienced AI professionals to mentor learners enrolled in our business-focused AI programs. Our learners are typically managers, executives, and other senior professionals responsible for AI initiatives inside their organizations. They are working through structured Udacity curriculum and applied projects. Mentors are there to deepen understanding, provide context from real-world experience, and help connect course concepts to how AI is actually deployed. This is not a purely academic role. We’re looking for practitioners who have actually worked with AI in production environments and can speak candidly about what works, what fails, and why. Responsibilities: Reinforce and expand on concepts covered in Udacity’s AI business leader programs. Guide learners through Udacity course projects, providing structured, actionable advice. Share practical industry experience on how AI is deployed, managed, and scaled within organizations. Clarify complex AI concepts (e.g., generative models, agentic systems, RAG architectures, model evaluatio…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization",
+      "title": "Hopper: Staff Machine Learning Engineer, Pricing and Customization",
+      "company": "Hopper",
+      "score": 72,
+      "reason": "ML工程岗要求Python、训练部署与ETL管线，与候选人端到端模型交付经验高度契合，但定价领域和Staff级别要求偏高。",
+      "url": "https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-17T20:20:07+00:00",
+      "description": "Headquarters: Spain - Remote About the Role As a Staff Machine Learning Engineer on Hopper's Pricing and Customization team, you'll build and improve the ML pricing and sort models behind travel products used by millions of travelers worldwide, owning them from development through real-time production deployment. Pricing and sort shape what travelers see first and what they pay, so your work moves conversion and revenue directly. The role goes well beyond the model: you'll challenge how products are built and presented, make data-backed cases for better alternatives, and take your results to executive stakeholders. What would your day-to-day look like Implement automated, reusable ML training pipelines that power consistent, scalable model delivery across the partner portfolio Develop and deploy real-time ML pricing solutions to production, owning the full path from model to live environment Challenge existing product construction and UX, building data-backed business cases to ship alternatives that improve the customer experience Build ETL pipelines with thoughtful feature engineering so pricing models get clean, reliable inputs Contribute to the development and management of the data pipelines that power our decision-making Measure business performance by identifying and refining KPIs and creating reporting frameworks that monitor them continuously Find new opportunities for revenue growth by becoming the expert on our data and customers An ideal candidate has Deep understanding of ML algorithms and when to apply them to pricing, sort, or similar commercial problems A track record of designing, implementing, and deploying pricing models into production using modern technologies Proficiency in Python, an object-oriented language, and SQL, applied to production ML syste…"
+    },
+    {
+      "id": "jobicy_162740",
+      "title": "AI Algorithms/Software Engineer",
+      "company": "Mythic",
+      "score": 62,
+      "reason": "AI算法工程师，PyTorch/ONNX模型优化与部署与候选人CV工程化经验重合，但偏硬件/模拟芯片且限美国。",
+      "url": "https://jobicy.com/jobs/162740-ai-algorithms-software-engineer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-18T02:29:07+00:00",
+      "description": "📍 USA\nMythic is building the future of AI computing with breakthrough analog technology that delivers 100× the performance of traditional digital systems at the same power and cost. This unlocks bigger, more capable models and faster, more responsive applications—whether in edge devices like drones, robotics, and sensors, or in cloud and data center environments. Our technology powers everything from large language models and CNNs to advanced signal processing, and is engineered to operate from –40 °C to +125 °C, making it ideal for industrial, automotive, aerospace, and defense. We’ve raised over $100M from world-class investors including Softbank, Threshold Ventures, Lux Capital, and DCVC, and secured multi-million-dollar customer contracts across multiple markets. The AI Engineering team Builds software pipelines that adapt neural networks (such as Hugging Face, Ultralytics, or custom models) for deployment on Mythic’s hardware. Develops advanced quantization-aware and analog-aware retraining algorithms leveraging PyTorch and ONNX. Hardens networks to analog effects via advanced network regularization. Models analog effects and their impact on network performance. Works cross-functionally to validate and debug hardware. Contributes to the co-design of next-generation hardware. Brings up and customizes neural networks. Here's what you will do Optimize Mythic’s analog-aware software toolchain for network accuracy, latency, and ease-of-use. Design algorithms and tools for Mythic’s neural network conversion pipeline. Build high-fidelity, computationally-efficient hardware models. Contribute to silicon bring-up, debugging, and validation. Improve software through refactoring, testing, documentation, and other engineering best practices. Stay current with advances in deep learni…"
+    },
+    {
+      "id": "jobicy_162990",
+      "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
+      "company": "Reddit",
+      "score": 60,
+      "reason": "Staff ML工程师涉及多模态嵌入与表示学习，与候选人深度学习经验部分重合，但偏广告推荐且层级偏高、限英荷远程。",
+      "url": "https://jobicy.com/jobs/162990-staff-machine-learning-engineer-ads-foundational-representations-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-18T02:30:34+00:00",
+      "description": "📍 Netherlands,  UK\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remotely from anywhere in the UK or the Netherlands. The Ads Foundational Representations (AFR) team develops signals and representations of Reddit’s core entities (ads, posts, users, and so on), capturing the semantic, contextual, and behavioral information that Reddit Ads needs. We work on building embeddings to understand content and users' interests based on the content they engage with. Our team has the potential to highlight one of Reddit's biggest differentiators: genuinely curated, high-quality, extremely relevant, and daily updated organic content. We are a Machine Learning/Data heavy team with a focus on the following areas: Multimodal & Content Embeddings - Make sense of organic (posts, comments, subreddits) and promoted (ads, shopping products, their landing pages) text and media content by embedding them into a shared space. Contextual and Behavioral Relevance - Working with Product & Data Science, establishing definitions of what ads are relevant to users and the content we show them next to, building metrics and fine-tuning embeddings to better reflect relevance. Knowledge Graph Embeddings - Building representations for the Knowledge graph entities, e.g., intellectual properties/brands, to be used for high-pr…"
+    }
+  ]
+}
