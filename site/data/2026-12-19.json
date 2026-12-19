@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:31:53.151081+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent",
+      "title": "TRM Labs: Senior AI Automation Engineer - Talent",
+      "company": "TRM Labs",
+      "score": 82,
+      "reason": "多智能体编排、自主规划与LLM工程与候选人当前AI Agent/RAG方向高度契合，资深层级匹配，仅需注意美国时区与招聘领域业务背景差异。",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-18T10:20:07+00:00",
+      "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Opportunity What if AI agents could run the entire operational engine behind recruiting, giving humans more time to do what they do best: build relationships, exercise judgment, and inspire exceptional people to join them? At TRM Labs, we're building toward that future. You'll architect an ecosystem of autonomous, interconnected AI agents that own recruiting operations end to end, from launching a search and building qualified talent pipelines to orchestrating interviews and delivering an exceptional candidate experience. You'll tackle complex engineering challenges spanning multi-agent orchestration, persistent memory, autonomous planning, continuous learning, and human oversight. With direct access to the people operating your systems, you'll see your work translate into measurable business outcomes. This is an opportunity to pioneer a new model for how humans and AI work together, while accelerating TRM's ability to build the teams advancing our mission to build a safer financial system. The impact you will have: Architect and build autonomous, goal-oriented Job Agents that develop search strategies, orchestrate specialized agents, monitor performance, diagnose bottlenecks, and adapt their execution to achieve hiring outcomes. Develop specialized agents that own complex recruiting workflows across talent research, sourcing, personalized candidate engagement, interview …"
+    },
+    {
+      "id": "jobicy_169901",
+      "title": "Senior Data Engineer",
+      "company": "Keebo",
+      "score": 68,
+      "reason": "数据工程+MLOps+AI Agent工作流，与端到端模型交付和LLM工程经验高度契合，全远程但限美国。",
+      "url": "https://jobicy.com/jobs/169901-senior-data-engineer-13",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-18T16:24:12+00:00",
+      "description": "📍 USA\nKeebo automatically optimizes cloud data warehouses for Snowflake and Databricks to control compute costs without hurting query performance. Our platform learns each customer's workloads and adjusts warehouse settings in real time, so data teams don't have to. We're venture-backed, built on years of database and machine learning research, and fully remote. About the Opportunity We're an AI-first engineering team. We use agents across design, implementation, review, and testing, and we hold their output to the same standard as any other pull request: read it, question it, and reject it when it's wrong. We adopt new tools and processes quickly, and we drop what isn't working. As a Senior Data Engineer, you'll design and scale the data pipelines and machine learning infrastructure behind our platform. You'll use AI to multiply your own output and the team's, and work directly with product and machine learning engineers to turn customer data into models and features that ship. You Will Design and build reliable data pipelines that process large volumes of customer warehouse data Build and run the machine learning operations infrastructure that takes models from training to production: feature pipelines, training jobs, deployment, and monitoring Own data quality and data modeling, so the data behind our models and customer-facing features is accurate and trustworthy Use AI coding tools effectively by writing clear specs and context, running agents on parallel workstreams, and reviewing their output critically Build shared AI workflows, guardrails, and review standards that make everyone move faster Evaluate new tools and models, and share the worthy ones with the team Write architecture docs that explain what we're building, the tradeoffs, and why Understand customer needs a…"
+    },
+    {
+      "id": "jobicy_169920",
+      "title": "Forward Deployed Engineer",
+      "company": "Twilio",
+      "score": 60,
+      "reason": "Forward Deployed Engineer偏AI方案落地与客户交付，与端到端AI交付经验契合，但限日本且偏售前。",
+      "url": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-18T17:42:26+00:00",
+      "description": "📍 Japan\nWho we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Forward Deployed Engineer. About the job This position is needed to support our GTM Innovation (GTMI) team, where you'll own the technical side of your engagements, from solution vision to production readiness. You'll recommend the solution, build and prove it hands-on with the customer's engineers, and make it repeatable for the next customer. Many enterprise AI projects stall at the last mile. Our FDEs recommend the solution, build and prove it hands-on with the customer, and make it repeatable for the next one. You'll scale that motion across Twilio's new solutions.Engagements typically run 6 to 12 weeks, and you'll usually work on more than one at a time. GTM Innovation (GTMI) is where Twilio’s newest solutions go to market first. Our Specialist AEs…"
+    }
+  ]
+}
