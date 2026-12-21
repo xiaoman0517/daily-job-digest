@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:59:31.711666+00:00",
+  "count": 1,
+  "jobs": [
+    {
+      "id": "jobicy_163438",
+      "title": "SAR Image Annotation Consultant",
+      "company": "ICEYE",
+      "score": 62,
+      "reason": "SAR影像标注顾问，与遥感/GIS背景高度相关且明确远程，但为短期合同且偏标注非算法开发。",
+      "url": "https://jobicy.com/jobs/163438-sar-image-annotation-consultant",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-21T01:09:40+00:00",
+      "description": "Location: Remote | EU Department: ISR Analytics Reports to: VP of Analytics Employment Type: Consultant (4 months; potential to extend) Why this role matters As a SAR Image Annotation Consultant at ICEYE , you will support our mission to deliver actionable intelligence from space by providing high-quality and precise annotation of Synthetic Aperture Radar (SAR) imagery. Your work directly contributes to the accuracy and reliability of our data products, empowering timely decisions for defense, intelligence, natural disaster response, and commercial applications. Please note, while this while position will start as a short-term contract of 4 months, if ICEYE decides to move into a full-time, permanent contract after this period, this opportunity would be located in either our Finland headquarters, or our office in Berlin, Germany. Who We Are ICEYE delivers space-based intelligence, surveillance, and reconnaissance (ISR) capabilities to governments and allied nations. Our SAR technology and constellation provide day/night and all-weather Earth Observation, supporting diverse use-cases from security and maritime monitoring to insurance and disaster response. Our global team of 900+ people is united by a vision to improve life on Earth by being the global source of truth in Earth Observation. Your Day-to-Day Responsibilities Accurately annotate SAR imagery using ICEYE’s internal tools and guidelines Collaborate with product, research, and engineering teams to ensure annotation requirements are met Maintain high standards of data quality, traceability, and documentation Communicate effectively to flag uncertainty, changes in data quality, and edge cases Support the continual improvement of annotation processes and tooling Help develop training materials and best practices fo…"
+    }
+  ]
+}
