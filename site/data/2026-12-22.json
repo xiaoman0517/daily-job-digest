@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:54:01.135961+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "id": "jobicy_163629",
+      "title": "Applied AI Data Scientist",
+      "company": "AE Studio",
+      "score": 78,
+      "reason": "Python、LLM全生命周期（RAG、few-shot、微调、评估）与候选人AI应用开发方向高度重合，但偏统计/因果ML且限美国。",
+      "url": "https://jobicy.com/jobs/163629-applied-ai-data-scientist",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-22T02:38:24+00:00",
+      "description": "📍 USA\nAE Studio builds products, platforms, and internal ventures that increase agency for all conscious beings. We combine world-class software engineering, AI expertise, and product design to ship ambitious projects that matter. ABOUT THE ROLE As a Data Scientist at AE Studio, you’ll work on a mix of client projects and internal research initiatives. You’ll solve real-world problems, help build meaningful products, and contribute to groundbreaking AI alignment research. Your work will involve building data-driven solutions, leveraging machine learning models, and using your creativity to deliver results that matter. In addition to client projects, you’ll have the opportunity to propose and pursue high-impact research projects , especially those aligned with our mission of increasing agency. Promising projects could even become prioritized skunkworks initiatives. We want problem-solvers who are adaptable, collaborative, and excited to push boundaries. If this sounds like you, let’s talk. ABOUT YOU You thrive on solving challenging problems and bring a mix of technical expertise, creativity, and humor to your work. You enjoy working independently but also love collaborating with a team that shares your passion for making a difference. Required Skills and Experience Fluency in Python .. Experience with LLM lifecycle: prompt design/engineering, prompting techniques (RAG, few-shot, CoT, etc.), vector databases, multimodality, fine-tuning, and evaluation. Proven data science experience : You’ve been a key contributor to impactful projects and know how to deliver results with real-life outcomes. Statistical & causal ML fundamentals: expertise in experimental design, uncertainty quantification, and rigorous model evaluation across tabular, time-series, and foundation-model fine-tun…"
+    },
+    {
+      "id": "jobicy_163642",
+      "title": "Staff ML/AI Platform Engineer",
+      "company": "BetterHelp",
+      "score": 72,
+      "reason": "ML/AI平台工程与候选人模型部署、Docker/AWS工程化经验契合，但Staff级平台工程要求偏高且限美国。",
+      "url": "https://jobicy.com/jobs/163642-staff-ml-ai-platform-engineer",
+      "source": "Jobicy",
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "posted_at": "2026-12-22T02:38:16+00:00",
+      "description": "📍 USA\nWho are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of over 30,000 licensed therapists has helped millions of people take ownership of their mental health and change their lives forever. And we’re not stopping there – as the unmet need for mental health services continues to grow, BetterHelp is committed to being part of the solution. As a Staff ML/AI Platform Engineer at BetterHelp, you’ll join a diverse team of licensed clinicians, engineers, product pros, creatives, marketers, and business leaders who share a passion for expanding access to therapy. And as a mental health company, we take employee mental health just as seriously as we do our mission. We deeply invest in our team’s well-being and professional development, because we know that business and individual growth go hand-in-hand. At BetterHelp, you’ll carve your own path, make an immediate impact, and be challenged every day – with a supportive community behind you the whole way. What are we looking for? BetterHelp is looking for a Staff ML/AI Platform Engineer to join its data team. BetterHelp intends to work on a series of interesting AI driven projects. The ideal candidate should have a combination of experience in platform engineering, machine learning, and software engineering. As a Staff ML/AI Platform Engineer on the team, you will be responsible for doing platform work to help productionizing and scale AI/ML products. You will also assist ML Engineers and Data Scientists in deploying their code into production. You will have a pivotal role in…"
+    },
+    {
+      "id": "jobicy_163627",
+      "title": "Machine Learning Engineer, Perception",
+      "company": "Path Robotics",
+      "score": 70,
+      "reason": "计算机视觉/深度学习+Python与候选人CV工程化落地经验契合，但偏机器人点云感知且限美国。",
+      "url": "https://jobicy.com/jobs/163627-machine-learning-engineer-perception",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-22T02:37:50+00:00",
+      "description": "📍 USA\nBuild the Path Forward At Path Robotics , we’re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world closing the skilled labor gap and transforming industries. We go beyond traditional methods, combining perception, reasoning, and control to deliver field-ready AI that is risk-aware, reliable, and continuously improving through real-world use. Big, hard problems are our everyday work, and our team of intelligent, humble, and driven people make the impossible possible together. We're seeking passionate CV/ML Engineers to join our team at the intersection of welding science and artificial intelligence. We currently have experienced (L3/L4), senior (L5) and staff (L6) level openings within the team. You'll use your skills in problem solving, computer vision, deep learning, and Python programming to tackle challenges in our field alongside our talented teams. What You’ll Do Experienced: Implement, validate, and iterate on machine learning algorithms for weld perception tasks, including point cloud registration, seam detection, and joint geometry estimation, progressively expanding coverage across joint types and part geometries. Build and maintain data pipelines for training and evaluating perception models, spanning annotated 3D scan data ingestion, synthetic data generation, and structured dataset management for iterative model improvement. Run rigorous model evaluation experiments, including failure mode analysis, FP/FN rate characterization, and benchmarking against quantitative registration accuracy thresholds, and communicate findings clearly to guide next steps. Integrate trained models into production ROS-based robotics services, ensuring low-latency inference and compatibility with deployed…"
+    },
+    {
+      "id": "jobicy_163686",
+      "title": "Senior Software Engineer",
+      "company": "3Y Health",
+      "score": 68,
+      "reason": "AI原生医疗平台全栈工程师，涉及AI Agent与工作流，与候选人LLM/Agent及Python后端经验较契合，但地点在巴西。",
+      "url": "https://jobicy.com/jobs/163686-senior-software-engineer-27",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-22T02:38:44+00:00",
+      "description": "📍 Brazil\nAbout 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance. We currently serve applied behavior analysis (ABA) therapy practices and are expanding into speech, occupational and physical therapy, and psychiatry. About the role Members of Technical Staff own features end to end. You'll work with the clinicians and operators who use what we build, scope the problem, design and build the solution across the stack, deploy it and follow how it performs in production. Our engineering team is flat, with no sub-teams, so you'll work across the whole platform. We build with AI coding agents every day and expect you to do the same. What you'll do Design and build AI agents and automated workflows for clinic operations, such as insurance benefits verification, prior authorizations, patient intake, claims and clinical documentation Build features for clinicians, patients and families, and our internal operations team, on web and mobile Take ambiguous problems from 0 to 1, working with operators and clinicians to define the problem, write the spec and ship a first version Design the services, data models and APIs behind your features and manage the infrastructure as code Own your services in production: deployments, monitoring and incident response Write evals for model-facing features and track the metrics of the workflows you ship Work with protected health information (PHI) safely, with least-privilege access, no PHI in logs and auditable changes Build and maintain the skills, plugins, M…"
+    }
+  ]
+}
