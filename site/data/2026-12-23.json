@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:22:27.857916+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "jobicy_170608",
+      "title": "Senior AI Applications Engineer, Finance",
+      "company": "Instacart",
+      "score": 82,
+      "reason": "AI应用工程师岗，聚焦LLM应用与数据平台，与候选人当前AI应用/Agent/RAG方向高度匹配。",
+      "url": "https://jobicy.com/jobs/170608-senior-ai-applications-engineer-finance",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-23T02:54:32+00:00",
+      "description": "📍 Canada\nWe're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Why this role is on the menu Most finance teams use AI to do the same work a little faster. We want to build what finance never could. Our goal is an AI-native technology and data platform for Instacart finance: trusted data, instant answers, intelligent finance. We are bringing finance's data together in one governed cloud data platform. Once the data is in one trusted place, finance can talk to it, and AI can take on work that used to take days. That is where you come in. You will be the first dedicated AI applications engineer inside Finance. You will sit with the accountants, analysts and systems engineers who run close, billing, revenue and tax, and build AI appl…"
+    },
+    {
+      "id": "jobicy_170619",
+      "title": "Senior Machine Learning Engineer, Fulfillment",
+      "company": "Instacart",
+      "score": 78,
+      "reason": "Senior ML Engineer全生命周期建模部署，与候选人PyTorch/端到端AI交付经验高度契合，但偏优化与履约领域。",
+      "url": "https://jobicy.com/jobs/170619-senior-machine-learning-engineer-fulfillment",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-23T02:55:18+00:00",
+      "description": "📍 Canada\nWe're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Instacart’s Enterprise AI organization builds intelligent products and platforms that help transform the grocery industry. Our teams apply machine learning, optimization, and software engineering to solve complex problems for customers, shoppers, retailers, brands, and internal partners. We are seeking a Senior Machine Learning Engineer to design, build, and deploy production machine learning systems that create measurable business impact. You will work across the full lifecycle of machine learning products, from problem formulation and data development through experimentation, deployment, monitoring, and continuous improvement. This role is ideal for an engi…"
+    },
+    {
+      "id": "jobicy_170637",
+      "title": "Senior Software Engineer, Enterprise AI",
+      "company": "Instacart",
+      "score": 68,
+      "reason": "企业AI高级软件工程师，与候选人LLM/Agent/RAG应用开发方向高度契合，远程友好。",
+      "url": "https://jobicy.com/jobs/170637-senior-software-engineer-enterprise-ai-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-23T02:56:53+00:00",
+      "description": "📍 Canada\nWe're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Instacart is transforming the grocery industry by building technology that helps people access the food they love while enabling retailers, brands, and shoppers to thrive. The Enterprise AI team develops intelligent systems and capabilities that support Instacart’s business and teams across the company. We are seeking a Senior Software Engineer to join the Enterprise AI team and help build reliable, scalable AI-powered solutions. You will work with engineers, product partners, data scientists, and stakeholders across the organization to turn complex business needs into high-quality products and platforms. This is an opportunity to work on technically challeng…"
+    }
+  ]
+}
