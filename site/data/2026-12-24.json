@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:31:07.053826+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/tebra-senior-machine-learning-engineer",
+      "title": "Tebra: Senior Machine Learning Engineer",
+      "company": "Tebra",
+      "score": 88,
+      "reason": "端到端ML模型与AI Agent交付、LLM/RAG应用，与候选人技能和5年+经验高度匹配且明确远程。",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-23T09:00:22+00:00",
+      "description": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging. About the Role As a Senior Machine Learning Engineer , you will build and improve the machine learning models, AI agents, and reusable components that power Tebra’s platform across Care Delivery, Patient Experience, and Revenue Cycle Management. This is a hands-on role with end-to-end ownership of specific ML systems, from early experiments through deployment and ongoing improvement. You will use Tebra’s healthcare data, feedback from practice staff, and real-world outcomes to help independent practices spend less time on manual work and make fewer errors. Your Area of Focus Partner with Product, Engineering, Data, and healthcare experts to identify where automation can help , flag risks, and define how to measure success. Build and deploy models and AI agents for healthcare workflows. Choose the simplest approach that works, using rules, predictive models, retrieval, or large language models (LLMs). Design experiments that compare new approaches against a simple baseline. Test whether techniques such as supervised fine-tuning improve results enough to justify the added cost and complexity. Build data pipelines that connect model decisions with human corrections and real-world outcomes. Check data quality and validate labels with domain experts before using them for training or evaluation. Evaluate model quality, agent behavior, and safety before an…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us",
+      "title": "M-Files: AI Solutions Engineer - US",
+      "company": "M-Files",
+      "score": 82,
+      "reason": "LLM原型到生产落地的端到端AI工程岗，与候选人AI应用/Agent/RAG及交付经验高度契合。",
+      "url": "https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "posted_at": "2026-12-23T16:40:21+00:00",
+      "description": "Headquarters: Austin, Texas, United States APPLICATION WINDOW: We encourage you to apply if interested. We will review applications on a rolling basis and keep candidates informed on next steps. Who We Are M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business, connecting documents to related people, projects, and transactions. With our unique metadata-driven architecture, organizations can model content in line with their business processes, unify information across silos, and apply AI at scale. The result is greater productivity, reduced risk, and smarter, faster decisions for over 6,000 customers in 100+ countries. For more information, visit www.m-files.com Summary of the Role M-Files is building a company-wide capability to operationalize AI, turning promising LLM prototypes into secure, reliable, maintainable internal tools that materially improve how teams work. As an AI Solutions Engineer in our Internal AI Solution Development team , you'll be a hands-on builder, partnering with business leaders across Sales, Marketing, Revenue Operations, Customer Success, and other business functions to identify high-value workflows that can be accelerated with AI, reshape the underlying processes where needed, and build, deploy, and operate AI-enabled solutions end-to-end. This is not a traditional product software engineering role, nor is it a RevOps analytics role. Instead, it is an execution-oriented AI engineering role embedded in the business. You’ll move quickly from problem definition …"
+    },
+    {
+      "id": "jobicy_170950",
+      "title": "Sr. AI Engineer",
+      "company": "6sense",
+      "score": 82,
+      "reason": "Sr. AI Engineer做Agent/LangGraph/MCP/Python，与候选人LLM/Agent/RAG工程高度契合，但要求美国PT/ET时区。",
+      "url": "https://jobicy.com/jobs/170950-sr-ai-engineer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-23T20:41:37+00:00",
+      "description": "📍 USA\nOur Mission: 6sense 's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in deﬁning the future of our industry-leading technology. 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers. We want 6sense to be the best chapter of your career. Senior AI Engineer, Agentic Platform Location: United States, PT or ET About the Role 6sense has agents and an MCP server in production today, used by real customers. This role takes them further by building more capable agents, strengthening the API and tool layer, and expanding an ecosystem that external agents, clients, and partners can connect to. You'll work across the full path from a customer's agent to 6sense data and actions, including APIs, tools, MCP, orchestration, context, evaluation, and security. 6sense is working to become the default Contextual Intelligence layer for B2B, and agents and MCP are how that context reaches customers, partners, and their AI tools. You'll partner closely with the team building contextual intelligence, write production Python daily, own multi-month projects, support the teams and customers who depend on these systems, and keep the platform current as the agent tooling landscape evolves. What You'll Own Agents and Orchestration Extend LangGraph orchestrators with typed state, conditional routing, subgraphs, checkpointing, durable execution, and huma…"
+    },
+    {
+      "id": "jobicy_171017",
+      "title": "Senior AI Platform Developer",
+      "company": "MaintainX",
+      "score": 78,
+      "reason": "高级AI平台开发，涉及LLM集成、后端API与生产可靠性，与候选人LLM/Agent及FastAPI/AWS经验高度重合，但需加拿大时区。",
+      "url": "https://jobicy.com/jobs/171017-senior-ai-platform-developer",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-24T02:56:22+00:00",
+      "description": "📍 Canada\nMaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions , the organization unifying Autodesk's operations platform alongside Tandem, FlexSim and Fusion Operations. Autodesk's strategy is to converge design, make and operate into one continuous lifecycle: design an asset, build it, run it, then feed what you learn running it back into the next design. Autodesk had design and make. Operate is the phase that tells you what actually happened, and it is ours. We’re looking for a Senior AI Platform Developer to build the shared systems that enable teams across MaintainX to ship AI-powered products reliably at scale. You will design and operate internal services that standardize how AI workloads run in production, with clear abstractions, safe defaults, and strong observability. This role is focused on platform leverage- reducing operational and cognitive load for other developers while raising the bar for reliability, performance, and delivery speed across the AI stack. What you’ll do: Build and operate scalable backend services and internal APIs for the AI platform. Integrate LLMs and AI tool execution into reliable, production-ready workflows. Own production reliability for AI platform infrastructure through observability, alerting, and incident response. Improve performance and cost efficiency of AI runtimes through profiling, tuning, and capacity planning. Contribute to shared infra: CI/CD, observability, deployments Abou…"
+    }
+  ]
+}
