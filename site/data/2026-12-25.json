@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:39:40.955658+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "id": "remotive_2091138",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "score": 62,
+      "reason": "远程友好且要求5年以上经验，Python/AWS/AI辅助编码有重合，但核心是React/Node全栈，与候选人AI/LLM方向偏离较大。",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "source": "Remotive",
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "react js",
+        "ruby/rails",
+        "scala",
+        "security",
+        "shopify",
+        "UI/UX",
+        "wordpress",
+        "blockchain",
+        "AI/ML",
+        "automation",
+        "project management",
+        "react native",
+        "rust",
+        "product management",
+        "electron",
+        "solidity",
+        "Typescript ",
+        "angular ",
+        "Site Reliability",
+        "infrastructure security",
+        "next.js",
+        "infrastructure"
+      ],
+      "posted_at": "2026-12-18T17:17:18+00:00",
+      "description": "📍 USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)\nLemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior Node & React Developers with: 5+ years of software development experience Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years 2+ years of commercial experience with Next.js Expertise in TypeScript, AWS and AI-assisted coding is a must. Other requirements: You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production. You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents). You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls. You work remotely on a full-time basis and deliver independently, without close supervision. You ramp up quickly and start shipping within your first few weeks. NOT YOUR TECH STACK? We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Arc…"
+    },
+    {
+      "id": "jobicy_171274",
+      "title": "Software Engineer",
+      "company": "HighlightTA",
+      "score": 62,
+      "reason": "远程软件工程师岗位，强调AI Agent辅助开发，与候选人AI应用开发经验有一定契合，但技术栈偏通用且需新西兰时区。",
+      "url": "https://jobicy.com/jobs/171274-software-engineer-21",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-24T20:11:26+00:00",
+      "description": "📍 New Zealand\nAbout the Role We're partnering with a growing software company to hire a Software Engineer to join one of their cross-functional product teams: a small group of a Product Manager, a Designer and Engineers who own an area of the product from idea to release. This is a remote role on the Product Engineering team, reporting to the Engineering Manager. AI agents write nearly all of the code here, so about 99% of it won't be written by you. Your job is the engineering around it: understanding the problem, thinking through the design, giving agents clear specs and tests, understanding what they build, and reviewing the code that matters most before it ships. You'll start on well-defined changes with regular reviews from an experienced engineer, then grow into designing and delivering moderately complex features. Above all, the company hires for two traits: curiosity and perseverance. If you're excited about how AI is changing software and you stick with hard problems until they're solved, this role is for you. Key Responsibilities Plan Your Change Review upcoming work with your team and flag missing details or edge cases in writing. Help break larger features into smaller, testable changes. Draft acceptance criteria with help from an experienced engineer, then review them with the Product Manager and Designer. Design Before You Build Draft the technical spec for your change, following the team's architecture decisions and engineering standards. Think through data, security and what happens when things fail. Use agents to challenge your design, and talk through trade-offs with more experienced engineers. Direct the Agents Use AI agents to build, test and document your changes, including with in-house tooling you'll be taught to use. Give agents a clear spec and a way to check…"
+    }
+  ]
+}
