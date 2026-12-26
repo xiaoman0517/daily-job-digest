@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:22:48.473775+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "jobicy_171632",
+      "title": "Senior AI Engineer",
+      "company": "Paddle",
+      "score": 82,
+      "reason": "Senior AI Engineer，端到端构建Agent与AI自动化系统，与候选人LLM/Agent/RAG及端到端交付经验高度契合，仅欧洲时区略有限制。",
+      "url": "https://jobicy.com/jobs/171632-senior-ai-engineer-12",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-25T20:21:42+00:00",
+      "description": "📍 Ireland,  Portugal,  UK\nWhat do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence. As Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing, and support for their customers. It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce cost, and manage risk. Paddle is backed by KKR, FTV Capital, Kindred, Notion Capital, and 83North. The role: We’re looking for an entrepreneurial and technically strong Senior AI Engineer to join our Data & AI team and work across the business. You’ll report to the AI Enablement Lead. This is a builder’s role, end to end. You’ll work closely with the teams that keep Paddle running, such as Risk, Support, Finance and Operations, to solve high-value problems, design practical AI solutions and build them into reliable systems that people use every day. You’ll be expected to move comfortably from an ambiguous business challenge to a technical design, a working prototype, and then a production-ready solution. Your work could include developing agents that resolve routine requests, building systems that gather and summarise the evidence people need for a decision, or automating a process that’s run by hand today. You’ll own the full lifecycle of what you build, including evaluation, observability, reliability and cost optimisation. The focus is on automating business processes, usually by building on existing models rather than training your own. Machine learning and automated decisions in the product sit wi…"
+    },
+    {
+      "id": "jobicy_171614",
+      "title": "Founding Engineer",
+      "company": "Atomic",
+      "score": 72,
+      "reason": "Founding Engineer构建AI临床Agent与语音/聊天系统，与候选人LLM/Agent及端到端交付能力契合，但限美国且偏全栈创业角色。",
+      "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-25T19:21:01+00:00",
+      "description": "📍 USA\nAtomic is building the clinical AI layer for specialists. Specialty care represents one of the most consequential and expensive decisions a patient makes, yet the infrastructure supporting specialist decisions remains fragmented, manual, and reactive. We’re changing that by building an AI-powered clinical workforce embedded directly within specialty practices. Our platform helps patients navigate complex decisions, empowers clinicians to operate more efficiently, and enables healthcare organizations to deliver better outcomes at lower costs. Backed by leading investors and working with major national healthcare organizations and specialty practices, we’re bringing AI into real-world clinical environments with an established path to scale. Our ambition is to become the intelligent infrastructure through which specialty care is delivered. The Role We're hiring a founding engineering builder who wants to grow into our first engineering leader: someone who loves shipping production code from zero to one today, and wants to earn the right to hire and lead the team as we scale. In your first year you'll write much of the code yourself. You'll own the architecture, the AI systems and the integrations. You'll also spend real time on-site with clinicians, clinical staff and patients, learning the workflows you're automating. As we grow, you'll hire and lead the engineering team and set how we build. For someone with the ambition and the track record, this role grows into leading all of engineering as we scale. What You'll Do Build Ship AI-native products that automate clinical and administrative work: voice and chat agents, patient communication, chart synthesis. Own the platform end to end: backend, APIs, data and infrastructure, plus enough frontend and mobile to ship. Build t…"
+    },
+    {
+      "id": "jobicy_171631",
+      "title": "Staff Data Scientist",
+      "company": "Paddle",
+      "score": 60,
+      "reason": "Staff Data Scientist偏自动化决策与ML模型生产化，与候选人模型工程化经验部分重合，但更偏数据科学与决策建模。",
+      "url": "https://jobicy.com/jobs/171631-staff-data-scientist-3",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-25T20:21:40+00:00",
+      "description": "📍 Ireland,  Portugal,  UK\nWhat do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence. As Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing, and support for their customers. It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce cost, and manage risk. Paddle is backed by KKR, FTV Capital, Kindred, Notion Capital, and 83North. The role: We’re hiring a Staff Data Scientist to lead how Paddle automates decisions in its product. As Merchant of Record, we hold data that no payment provider or billing platform has on its own: subscription and pricing context alongside the outcome of every payment, across thousands of software businesses. Your job is to work out where automating a decision pays, get the hardest systems live, and keep them earning. Data Science at Paddle owns automated decisioning in the product : rules, machine learning models and agents that act on their own. Decision-support analytics sits with other teams. You’ll lead decisioning for one area of the business: choosing with Product and Finance which decisions to automate, building the most difficult ones yourself, and setting patterns that later systems reuse. The areas we’re looking at are payment performance and revenue recovery, sales and marketing operations, growth and monetisation, and risk, trust and compliance. There’s no ML engineering team to hand over to, so running systems in production is your job too. This is a hands-on individual contributor role, an…"
+    }
+  ]
+}
