@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:12:47.746903+00:00",
+  "count": 5,
+  "jobs": [
+    {
+      "id": "jobicy_172036",
+      "title": "Software Engineer",
+      "company": "PolicyMe",
+      "score": 82,
+      "reason": "AI驱动全栈岗，Python/React/AWS/LangChain/LangGraph与候选人高度重合，远程优先，仅限加拿大。",
+      "url": "https://jobicy.com/jobs/172036-software-engineer-22",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-27T01:31:06+00:00",
+      "description": "📍 Canada\nOverview of the role We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that’s remained largely untouched by the digital revolution, and PolicyMe is here to change that. As a remote-first, Toronto-based startup with big ambitions, we’re building the future of insurance in Canada and beyond. We're building a groundbreaking new product line that will transform the insurance broker experience through AI and machine learning. As an AI-Driven Full Stack Engineer, you'll be part of a team charting new territory - designing and implementing intelligent systems that automate manual processes and unlock powerful data-driven insights. You will work across the stack, contributing to front end, back end, and AI/ML initiatives, while also participating in architecture discussions, release planning, and company-wide engineering initiatives. Our core stack includes Python, React, Redux, PostgreSQL, n8n, LangChain/LangGraph and AWS , and we are always open to adopting new tools and technologies that help us deliver better results. What you'll be doing: Design and develop full stack features for our AI-powered web application using Python, React, Redux, PostgreSQL, and AWS Integrate AI models and APIs for tasks like document processing, data extraction, recommendation engines etc. Work closely with Sr. Engineers experienced in AI to seamlessly integrate models into production Research and prototype new AI applications to continuously enhance our product capabilities Construct scalable, secure, and observable cloud architectures for our core AI services Implement robust data pipelines to fuel AI model training and inference Craft seamless user experiences that surface AI-powered functionality Participa…"
+    },
+    {
+      "id": "jobicy_171976",
+      "title": "Staff Applied AI Engineer",
+      "company": "Playlab",
+      "score": 78,
+      "reason": "Staff应用AI工程师，Agent/LLM应用开发与候选人当前方向高度契合，仅需美国时区。",
+      "url": "https://jobicy.com/jobs/171976-staff-applied-ai-engineer-3",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-26T20:32:15+00:00",
+      "description": "📍 USA\nAbout Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip educators & students to build custom AI apps for their unique context. Over 100,000 educators have published apps on Playlab. At Playlab, we believe that AI is a new design material, one that should be shaped by many to bring their ideas about learning to life. If you're passionate about building creative, equitable futures for students and teachers, we hope you'll join us. About the role Playlab is looking for a Staff Applied AI Engineer to construct systems that enable teachers and students to build agents as capable as the best AI products in the world, and to make them good for learning. Educators on Playlab build their own AI apps, and increasingly their own agents. What those agents can do to support a classroom depends on the capabilities they can draw on, and on how well those capabilities work together. We're moving from chatbots to a wider range of experiences that educators build, share and improve. Other fields have already pushed agentic products much further than education has. We want someone who has been there (building AI-native products where agents do real work for real users) to bring that experience and take it further for schools. You don't need a background in education; we'll bring you into the classrooms. This is a staff level individual contributor role reporting to engineering leadership. Here, Staff means raising what the whole team can build with AI, not only shipping your own agents. You'll work closely with product engineers, our learning engineers, trust and safety, machine learning and t…"
+    },
+    {
+      "id": "jobicy_172027",
+      "title": "Senior Forward Deployed Engineer — Full Stack & AI",
+      "company": "Oowlish Technology",
+      "score": 72,
+      "reason": "全栈+AI前向部署工程师，契合候选人AI应用开发与端到端交付能力，但需较强全栈前端经验且限拉美地区。",
+      "url": "https://jobicy.com/jobs/172027-senior-forward-deployed-engineer-full-stack-ai-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-27T00:38:13+00:00",
+      "description": "📍 Argentina,  Brazil\nJoin Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for a highly skilled and proactive Senior Forward Deployed Engineer (Full Stack & AI) to work directly with business stakeholders, identify operational challenges, and design and implement AI-powered solutions that improve business efficiency. This is not a traditional software engineering role focused solely on executing predefined technical requirements. As a Forward Deployed Engineer, you will combine strong full-stack development expertise, practical AI knowledge, and a product-oriented mindset to understand how businesses operate, uncover opportunities for automation, and build solutions that deliver measurable value. You will take ownership of initiatives from initial discovery and technical design through implementation, deployment, and continuous improvement. The ideal candidate is an experienced engineer who enjoys solving ambiguous problems, working directly with stake…"
+    },
+    {
+      "id": "jobicy_172024",
+      "title": "Senior Forward Deployed Engineer — Data Engineering & AI",
+      "company": "Oowlish Technology",
+      "score": 70,
+      "reason": "数据工程+AI前向部署岗，与候选人数据处理与AI落地经验契合，但偏数据管道工程且限巴西。",
+      "url": "https://jobicy.com/jobs/172024-senior-forward-deployed-engineer-data-engineering-ai-2",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-27T00:37:49+00:00",
+      "description": "📍 Brazil\nJoin Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for a highly skilled and proactive Senior Forward Deployed Engineer (Data Engineering & AI) to help businesses transform their operations through data engineering, artificial intelligence, and intelligent automation. This role combines strong data engineering expertise, practical AI knowledge, and a product-oriented mindset to identify business challenges and develop scalable, data-driven solutions. As a Forward Deployed Engineer, you will work directly with business stakeholders to understand operational processes, identify inefficiencies, and design solutions that connect enterprise data with AI-powered applications and workflows. You will take ownership of initiatives from business discovery and technical design through data integration, implementation, deployment, and continuous improvement. The ideal candidate is an experienced Data Engineer who understands how businesses o…"
+    },
+    {
+      "id": "jobicy_172018",
+      "title": "Full Stack Web Engineer (Python & React)",
+      "company": "Oowlish Technology",
+      "score": 68,
+      "reason": "Python+React全栈岗并集成AWS Bedrock AI服务，与候选人Python/AWS/LLM经验较契合，但偏前端且限拉美。",
+      "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-27T00:37:20+00:00",
+      "description": "📍 Argentina,  Brazil,  Mexico\nJoin Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role We are looking for an experienced Senior Web Application Engineer to build a modern web-based chat application that connects users with an AI-powered backend built on AWS Bedrock. This role focuses on designing and developing an intuitive, responsive, and scalable chat interface while integrating seamlessly with AI services through REST APIs. You will collaborate closely with AI engineers to deliver an exceptional conversational user experience powered by enterprise-grade AI technologies. The ideal candidate combines strong frontend development expertise with backend integration experience and enjoys building user-centric web applications powered by modern AI platforms. Key Responsibilities: Design and develop modern web applications using React and Python. Build intuitive chat-based user interfaces for AI-powered applications. Integrate frontend applications with AWS Bedrock AI services throug…"
+    }
+  ]
+}
