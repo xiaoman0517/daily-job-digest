@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:08:00.732550+00:00",
+  "count": 1,
+  "jobs": [
+    {
+      "id": "jobicy_172293",
+      "title": "Senior Engineer - Perception Modeling",
+      "company": "Motional",
+      "score": 62,
+      "reason": "感知建模工程师，涉及目标检测/分割与深度学习部署，与CV工程化经验高度契合，但偏自动驾驶且要求美国。",
+      "url": "https://jobicy.com/jobs/172293-senior-engineer-perception-modeling",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-27T21:46:05+00:00",
+      "description": "📍 USA\nOn our Perception team, you have the opportunity to work with world-class ML engineers and research scientists, whose mission is to make self-driving vehicles a reality and to create a positive social impact. Our team works on the tech stack responsible for perceiving the dynamic scenarios, and further tracking and classifying objects around our robo-taxi. We are looking for engineers who are passionate about Level 4 autonomous driving technology, excited by intellectual challenges, and interested in pursuing career growth with a fast-growing company. What You'll Be Doing: Lead the architecture and development of advanced perception systems, focusing on, large-scale multi-modal foundation models, and robust knowledge generalization across vehicle generations Architect and scale synthetic data generation and sensor simulation capabilities to tackle long-tail edge cases, unseen off-log scenarios, and closed-loop evaluation Drive knowledge transfer from large teacher/foundation models to efficient onboard real-time perception models via advanced distillation and post-training techniques Productionize and deploy solutions onto autonomous vehicle fleets Provide technical leadership, mentorship, and guidance to senior and mid-level engineers on the team What We're Looking For: 3-5+ years of experience in Machine Learning, Computer Science, Robotics, or a related field Masters or Ph.D. in Machine Learning, Computer Science, Robotics, Applied Mathematics, Statistics, Physics or a related field; or equivalent industry experience In-depth understanding of common Machine Learning and Deep Learning algorithms Experience with designing, training, and analyzing neural networks for at least one of the following applications: object detection, semantic/instance segmentation, visual cla…"
+    }
+  ]
+}
