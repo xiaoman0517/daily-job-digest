@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:59:05.953367+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "id": "jobicy_173681",
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "company": "WIN Home Inspection",
+      "score": 82,
+      "reason": "Agentic AI与集成岗位高度契合候选人LLM/Agent/RAG与Python后端经验，APAC远程友好。",
+      "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-31T01:52:22+00:00",
+      "description": "📍 APAC\nABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to transform how customers access home services and how service professionals deliver them across the $700 billion U.S. home services industry. In this role, you will design and develop software applications, connect internal and external systems, and build intelligent workflows that automate complex business processes. You will work with emerging AI technologies while also contributing to the development of new products and platform capabilities. We are looking for engineers who combine strong software engineering fundamentals with proven experience building real-world AI applications, enjoy solving complex technical challenges, and can turn innovative ideas into reliable, production-ready solutions. KEY RESPONSIBILITIES Build software applications and platforms: Design, develop, and maintain scalable backend applications, APIs, and services that power WIN's existing and emerging digital products. Develop agentic AI capabilities: Build and enhance intelligent AI agents and automated workflows that can interact with systems, retrieve information, make decisions within defined parameters, and execute actions to complete business processes. Integrate systems and technologies: Develop robust integrations connecting internal applications, third-party platforms, AI services, and external tools using Python, REST APIs, webhooks, MCP, and other integration technologies. Engineer and optimize AI workflows: Integrate and orchestrate LLMs, AI agents, and external services, including evaluating and switching betw…"
+    },
+    {
+      "id": "jobicy_173686",
+      "title": "AI Application Engineer, APJ",
+      "company": "Arize AI",
+      "score": 72,
+      "reason": "AI应用工程师岗位，Python/LLM/LangChain/LangGraph等技能高度重合，但要求新加坡本地且需Golang/OpenTelemetry。",
+      "url": "https://jobicy.com/jobs/173686-ai-application-engineer-apj-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2026-12-31T02:56:29+00:00",
+      "description": "📍 Singapore\nAbout Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first prototype to production scale, Arize unifies build, test, and run in a single workspace, so teams can ship faster with confidence. Arize serves a rapidly growing customer base of 150+ leading enterprises and Fortune 500 companies. Customers like Booking.com , Uber, Siemens, and PepsiCo leverage Arize to deliver AI that works. The Opportunity We’re looking for an AI Application Engineer who thrives on solving hard problems with code. In this role, you'll have the opportunity to work at the cutting edge of generative AI in a high-impact role with autonomy and ownership. While we are a remote-first company, the nature of this role requires candidates to be based in the Singapore area. What You’ll Do Debug and fix issues in our platform (and ship PRs with your fixes). Build internal tools and copilots powered by generative AI to supercharge our team. Rapidly prototype proof-of-concepts for customer use cases. Work across Engineering, Product, and Solutions to unblock customers and push the boundaries of AI adoption. What We’re Looking For You have 2-5 years of experience in software. Strong in Python and Golang ; comfortable shipping fixes in production systems. Hands-on with generative AI (LLM APIs, frameworks, building copilots or automations) Hands-on with OpenTelemetry and deep familiarity with distributed tracing concepts. Familiarity with AI frameworks (CrewAI, Langchain, Langgraph, DiFy, LiteLLM, et…"
+    },
+    {
+      "id": "wwr_https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12",
+      "title": "Proxify AB: Senior Backend Developer (Python)",
+      "company": "Proxify AB",
+      "score": 72,
+      "reason": "5年+Python、AWS、Docker、CI/CD高度重合，远程友好但要求Django且限CET时区。",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Back-End Programming"
+      ],
+      "posted_at": "2026-12-30T11:57:29+00:00",
+      "description": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products. What we are looking for: 5+ years of experience building products with Python and Django. High proficiency in SQL with experience using databases like PostgreSQL. Experience scaling cloud infrastructures with Docker or Kubernetes is a plus. Experience managing cloud infrastructures, specifically AWS or GCP. You follow the best practices and conventions. Relevant experience in CI/CD and related tools. Ability to work with minimal supervision. Intermediate-advanced English level. You can communicate well with both technical and non-technical clients. Time zone: CET (+/- 3 hours). We are unable to consider applications from candidates in other time zones. Responsibilities: Ability to build libraries and frameworks of reusable efficient code. Competence in designing and implementing low-latency, stable and performing applications. Capacity to effectively collaborate with other team members and stakeholders remotely. Ability to implement data protection systems. Competence in data storage solutions. What we offer: Get paid, not played No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options. Predictable project hours Enjoy a harmonious work-life balance with consistent 8-hour working days with clients. Flex days, so you can recharge Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify. Career-accelerating positions at cutting-edge companies Discover exclusive long-term remote positions at the world's most exciting companie…"
+    },
+    {
+      "id": "jobicy_173605",
+      "title": "Lead Data Scientist",
+      "company": "ParetoHealth",
+      "score": 68,
+      "reason": "Lead数据科学家聚焦LLM/AI Agent与预测模型，与候选人AI应用开发高度契合，但需美国工作授权。",
+      "url": "https://jobicy.com/jobs/173605-lead-data-scientist",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2026-12-30T21:51:55+00:00",
+      "description": "📍 USA\nAbout ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take control of healthcare costs through a smarter, more sustainable model. Our mission is simple: give small and midsize employers the scale and protection they need to eliminate volatility and lower healthcare costs. By combining data-driven insights, innovative risk management, and the collective purchasing power of our community, we enable employers to reduce volatility, improve long-term outcomes, and reinvest savings into their businesses and their people. Headquartered in Philadelphia, ParetoHealth is growing rapidly and transforming one of the country's largest industries. Our success is fueled by talented people who are united by our four core values: Fire in the Belly, For the Greater Good, See the Field, and Get It Done Right. These values shape how we innovate, collaborate, make decisions, and deliver exceptional results for our clients and one another. If you're energized by solving complex challenges, thrive in a high-growth environment, and want to help reshape the future of healthcare, we'd love to meet you. Please note that ParetoHealth does not provide employment visa sponsorship for this position. Candidates must be authorized to work in the United States without sponsorship both now or in the future. Position Summary: The Lead Data Scientist will independently lead applied AI and data science workstreams, spanning predictive models, large language models (LLMs) and AI agents, that turn complex healthcare and underwriting data into measurable improvements in risk selection, pricing accuracy, operational efficiency and the underwriting experience. The …"
+    }
+  ]
+}
