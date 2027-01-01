@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:24:24.925079+00:00",
+  "count": 7,
+  "jobs": [
+    {
+      "id": "jobicy_174094",
+      "title": "AI Engineer — Federal Health IT",
+      "company": "Rackner",
+      "score": 88,
+      "reason": "LLM/RAG应用开发、模型输出评估与候选人当前AI应用方向高度契合，远程美国岗位，仅需Tier 3调查资格。",
+      "url": "https://jobicy.com/jobs/174094-ai-engineer-federal-health-it-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T02:12:03+00:00",
+      "description": "📍 USA\nAI Engineer — Federal Health IT Location: Remote — United States Security Requirement: Eligibility for a Tier 3 investigation About the Role Build AI-powered applications that help federal healthcare IT teams resolve issues faster, access trusted information, and deliver more effective technical support. Rackner is seeking an AI Engineer to bring large language models (LLMs) and retrieval-augmented generation (RAG) into real-world service desk operations. In this hands-on engineering role, you'll create practical tools that enhance human decision-making while embedding security, reliability, and responsible AI practices. What You'll Do Build LLM-powered applications that streamline ticket triage and help service desk teams resolve technical issues more efficiently. Develop RAG-based capabilities that make authorized enterprise knowledge easier to discover and use. Evaluate and refine model-generated outputs to strengthen accuracy, relevance, and reliability. Create workflows that enable AI to draft recommendations and suggest actions for human review before use. Embed security controls, monitoring, and human oversight throughout AI-enabled applications. Integrate intelligent automation into existing service desk processes using government-licensed or authorized tools. Partner with technical and operational teams to advance responsible AI adoption while adhering to applicable federal AI governance requirements. Required Qualifications 4+ years of software engineering experience, including building applications using large language models (LLMs). Experience with retrieval-augmented generation (RAG) and evaluating model output. Eligibility for a Tier 3 investigation. Preferred Qualifications Experience with the ServiceNow platform, including its AI capabilities. Experience…"
+    },
+    {
+      "id": "jobicy_174054",
+      "title": "Principal Applied AI Engineer / Forward-Deployed Engineer",
+      "company": "Qualified Digital",
+      "score": 88,
+      "reason": "明确远程的Applied AI工程师，要求LLM应用、Agent、RAG与端到端交付，与候选人当前方向高度契合。",
+      "url": "https://jobicy.com/jobs/174054-principal-applied-ai-engineer-forward-deployed-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T00:02:02+00:00",
+      "description": "📍 USA\nPrincipal Applied AI Engineer / Forward-Deployed Engineer About the Role We’re seeking a Principal Applied AI Engineer / Forward-Deployed Engineer to join our growing team. This is a full-time, remote position reporting to the EVP, Applied AI. This role is ideal for a senior engineer who enjoys working directly with business teams and clients to understand challenges, identify opportunities, and build practical AI-powered solutions. You’ll work across the full development lifecycle, taking ideas from initial discovery and experimentation through development, deployment, and ongoing improvement. The Principal Applied AI Engineer will build AI-assisted workflows, agents, and applications that solve real business problems. The ideal candidate combines strong software engineering fundamentals with hands-on experience developing and deploying LLM-powered applications. They should be comfortable working independently, navigating ambiguity, and delivering production-ready solutions without relying on a large engineering team. Responsibilities Work directly with QD teams and clients to understand business needs, identify opportunities, and translate requirements into practical AI-powered solutions Design, build, and deploy AI-assisted workflows, agents, and applications that address specific business challenges Take solutions from initial concept and prototyping through development, testing, production release, and ongoing support Integrate AI models and services with Google Workspace, Gemini Enterprise, internal company systems, APIs, and client-approved data sources Develop and implement retrieval-augmented generation (RAG) systems and other approaches that enable applications to access and use relevant business information Design and implement secure data access, permissions…"
+    },
+    {
+      "id": "jobicy_174072",
+      "title": "Agent Engineer - US Remote",
+      "company": "TRM Labs",
+      "score": 78,
+      "reason": "Agent工程师岗，LLM、RAG、agentic框架与候选人AI应用开发方向高度匹配，远程友好但限美国。",
+      "url": "https://jobicy.com/jobs/174072-agent-engineer-us-remote",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T00:12:00+00:00",
+      "description": "📍 USA\nBuild a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The AI Engineering Team is chartered with enabling next-generation AI applications , with a special focus on Large Language Models (LLMs) and agentic systems . Our mission is to build robust pipelines, high-performance infrastructure, and operational tooling that allow AI systems to be deployed with speed, safety, and scale . We manage petabyte-scale pipelines, serve models with millisecond-level latency, and provide the observability and governance needed to make AI production-ready. We’re also deeply involved in evaluating and integrating cutting-edge tools in the LLM and agent space — including open-source stacks, vector databases, evaluation frameworks, and orchestration tools that unlock TRM’s ability to innovate faster than the market. The impact you will have: Architect and implement a robust agentic framework that supports tool use, context retrieval, memory, and planning Build intelligent, modular agents that automate investigative tasks and augment analyst decision-making Extend and scale our LLM infrastructure (e.g. OpenAI, Anthropic, local models), including prompt engineering, RAG, and evaluation loops Design safe, observable, and auditable agent behaviors — ensuring reliability in high-sensitivity environments Evaluate performance across metrics like reasoning, latency, success rate, and hallucination, and iterate based on user feedback and system telemetry Contribute to a culture of high …"
+    },
+    {
+      "id": "jobicy_174063",
+      "title": "Senior Software Engineer (Applied AI)",
+      "company": "Teamworks",
+      "score": 75,
+      "reason": "应用AI工程师，LLM API、检索与agent工作流及0到1交付与候选人高度契合，但限美国。",
+      "url": "https://jobicy.com/jobs/174063-senior-software-engineer-applied-ai",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T00:02:31+00:00",
+      "description": "📍 USA\nWe're starting a new line of AI products for college athletic departments and professional sports organizations, and we haven't locked the product yet. That's on purpose. What we build will be decided by working prototypes and by what athletic staff tell us. You'll be one of two engineers in this role on a very small team, working closely with our go-to-market (GTM) team and other engineers. We want to move fast without shipping anything we can't trust. In this work, a confidently wrong answer loses credibility quickly, so speed and quality matter equally. We’re looking for people who are excited about building 0 to 1, getting feedback directly from users, and creating cutting-edge software. The Role Turn open-ended ideas into working demos using LLM APIs, retrieval, and agent workflows, so we pick a product direction based on evidence, not opinion. Work directly with coaches, athletic directors, compliance staff, and student-athlete support teams by putting prototypes in front of them and then let what you learn change what we build. Connect fragmented systems like rosters, schedules, performance data, academic records, and recruiting tools, and keep that data clean and reliable enough to power AI features. Define what \"good\" looks like for AI output, build the evals and feedback loops that measure it, and own the guardrails: access controls, FERPA and NCAA requirements, and knowing when to hand off to a human. Help decide which prototypes move forward, build the first deployable version, and write down what worked and what didn't. What I'm Looking For What You Must Bring Experience shipping an AI project built with LLM APIs, retrieval, or agent workflows that you can walk us through: the timeline, what you cut, what you refused to cut, and what you personally decided …"
+    },
+    {
+      "id": "jobicy_174081",
+      "title": "Forward Deployed Engineer, APJ",
+      "company": "Arize AI",
+      "score": 72,
+      "reason": "AI/Agent可观测性平台的前向部署工程师，GenAI工程与客户交付能力契合，但要求新加坡本地且偏客户面。",
+      "url": "https://jobicy.com/jobs/174081-forward-deployed-engineer-apj-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T01:16:47+00:00",
+      "description": "📍 Singapore\nAbout Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first prototype to production scale, Arize unifies build, test, and run in a single workspace, so teams can ship faster with confidence. Arize serves a rapidly growing customer base of 150+ leading enterprises and Fortune 500 companies. Customers like Booking.com , Uber, Siemens, and PepsiCo leverage Arize to deliver AI that works. The Opportunity We are seeking an experienced Forward Deployed AI Engineer to work directly with client engineering teams, manage multiple concurrent projects, and drive technical solutions that extend beyond our core platform offering. This is a client-facing, hands-on technical role that combines deep AI expertise with business acumen to deliver results on tight timelines while building lasting client relationships. While we are a remote-first company, the nature of this role requires candidates to be based in the Singapore area. What You’ll Do Partner directly with enterprise AI teams to design, implement, and scale production-grade GenAI observability and evaluation programs. Lead technical discussions with customer stakeholders ranging from engineers to senior executives, translating business priorities into scalable technical solutions. Build custom integrations, tooling, and workflows that extend the Arize platform to meet customer-specific requirements. Manage multiple concurrent customer engagements, driving projects from scoping through delivery while maintaining a high …"
+    },
+    {
+      "id": "jobicy_174073",
+      "title": "Staff Agent Engineer - US Remote",
+      "company": "TRM Labs",
+      "score": 72,
+      "reason": "Staff级Agent工程师，LLM/Agent/RAG与候选人当前方向高度契合，但Staff层级偏高且限美国。",
+      "url": "https://jobicy.com/jobs/174073-staff-agent-engineer-us-remote-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T00:12:01+00:00",
+      "description": "📍 USA\nBuild a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The AI Engineering Team is chartered with enabling next-generation AI applications , with a special focus on Large Language Models (LLMs) and agentic systems . Our mission is to build robust pipelines, high-performance infrastructure, and operational tooling that allow AI systems to be deployed with speed, safety, and scale . We manage petabyte-scale pipelines, serve models with millisecond-level latency, and provide the observability and governance needed to make AI production-ready. We’re also deeply involved in evaluating and integrating cutting-edge tools in the LLM and agent space — including open-source stacks, vector databases, evaluation frameworks, and orchestration tools that unlock TRM’s ability to innovate faster than the market. The impact you will have: Architect and implement a robust agentic framework that supports tool use, context retrieval, memory, and planning Build intelligent, modular agents that automate investigative tasks and augment analyst decision-making Extend and scale our LLM infrastructure (e.g. OpenAI, Anthropic, local models), including prompt engineering, RAG, and evaluation loops Design safe, observable, and auditable agent behaviors — ensuring reliability in high-sensitivity environments Evaluate performance across metrics like reasoning, latency, success rate, and hallucination, and iterate based on user feedback and system telemetry Contribute to a culture of high …"
+    },
+    {
+      "id": "jobicy_174098",
+      "title": "Backend Software Engineer — Secure Mission Systems",
+      "company": "Rackner",
+      "score": 68,
+      "reason": "Python/FastAPI/PostGIS/地理空间数据与候选人高度重合，但需美国DoD Secret安全许可且需定期到马里兰现场，门槛较高。",
+      "url": "https://jobicy.com/jobs/174098-backend-software-engineer-secure-mission-systems-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T02:12:08+00:00",
+      "description": "📍 USA\nBackend Software Engineer — Secure Mission Systems Location: Mainly remote, with onsite work in Laurel, Maryland, typically one day every six weeks for team-wide sprint planning. Exact timing may vary based on project needs. Clearance: Active final DoD Secret clearance required This position supports a pending contract opportunity and is contingent upon contract award, with an anticipated start in November 2026. Build Secure Software for a High-Impact Defense Mission Join Rackner to build secure backend services that support mission-planning and decision-support capabilities for a Department of Defense customer. You will take hands-on ownership of APIs, service integrations, data flows, distributed workflows, and automated testing—not simply complete isolated development tickets. The role offers exposure to secure software delivery, geospatial data, containerized applications, and backend services that support AI-enabled capabilities. This is a primarily remote role within the United States. Work will be performed using customer-provided systems, with virtual collaboration across the engineering team and periodic onsite sprint planning in Laurel, Maryland. What You Will Do Design, develop, test, and integrate secure backend services and APIs. Build and maintain backend services using Python, FastAPI, and C#. Develop REST APIs and support service-to-service communication using gRPC. Build asynchronous and distributed workflows using RabbitMQ and Celery. Develop and integrate relational and geospatial data capabilities using PostgreSQL and PostGIS. Containerize and deploy backend services in OpenShift-based environments. Work within GitLab-based development and CI/CD workflows. Apply secure software-development lifecycle practices throughout design, implementation, testin…"
+    }
+  ]
+}
