@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:53:58.395559+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "id": "jobicy_174399",
+      "title": "Senior AI/ML Engineer",
+      "company": "Limbic",
+      "score": 78,
+      "reason": "Senior AI/ML工程师岗，涉及LLM/Agent与临床AI产品，与候选人AI应用开发及端到端模型交付高度契合，仅需北美时区。",
+      "url": "https://jobicy.com/jobs/174399-senior-ai-ml-engineer-3",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T20:41:19+00:00",
+      "description": "📍 Canada\nSenior AI/ML Engineer, remote in Canada: own the AI that assesses patients for US healthcare providers and gets them to the right mental health care faster. About Limbic Limbic’s vision is to ensure the highest quality therapy is accessible to everyone, everywhere. Limbic has supported more than 820,000 patients across the UK and the US. We are used in over 50% of NHS Talking Therapies services, which makes us the largest-ever deployment of generative AI for direct patient care, and our AI now delivers end-to-end therapy to patients in the US under the supervision of licensed clinicians. Safety and science come first. We are the only AI mental health chatbot with UKCA Class IIa medical device certification, and the first AI-led mental healthcare company selected for the FDA’s TEMPO pilot. Our results are published in leading scientific journals: in a randomized, double-blind trial published in Nature Medicine, our AI agents scored higher than licensed CBT therapists on a standard measure of therapy skill. The Role As a Senior AI/ML Engineer, you will take ownership of the AI in our clinical assessment product for US healthcare organizations. A patient describes what they are struggling with in a conversation with our AI, which gathers their history, administers standard clinical questionnaires such as PHQ-9 and GAD-7, detects risk and recommends a treatment program for the organization’s clinicians to review. Every organization configures it for its own services, so the AI has to be safe and accurate across many clinical setups, not just one. The approach is proven at scale in the NHS, where it increased referrals from minority groups by 29%, as published in Nature Medicine. You will work in North American hours alongside product, engineering and clinical colleagues, in…"
+    },
+    {
+      "id": "jobicy_174365",
+      "title": "Staff Forward Deployed Engineer",
+      "company": "hims &#038; hers",
+      "score": 72,
+      "reason": "前向部署工程师需AI应用落地与业务嵌入能力，契合候选人LLM/Agent工程与端到端交付经验。",
+      "url": "https://jobicy.com/jobs/174365-staff-forward-deployed-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "posted_at": "2027-01-01T18:31:32+00:00",
+      "description": "📍 USA\nHims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. Hims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals . About the Role: We’re looking for a Staff Forward Deployed Engineer who’s passionate about using AI to change how teams across the business get their work done. You’ll embed with a team, learn how they actually work, and build the AI-powered workflows that make them faster and more effective. You start by mapping how the function operates today, then decide together with the team where AI can create the most value and build it. This is not a support role, a solutions-engineering role, or staff augmentation. You are a full engineer who works at the boundary between our AI platform and a business domain. You ship production systems, and the best of what you build for one team becomes a reusable capability for the whole company. You Will: Embed with a team. Work alongside a function for sustained periods, joining their day-to-day so you understand how they really operate. Map how the work gets …"
+    },
+    {
+      "id": "jobicy_174387",
+      "title": "Senior Machine Learning Engineer",
+      "company": "SeatGeek",
+      "score": 68,
+      "reason": "ML工程化与模型部署要求契合候选人端到端AI交付经验，但偏MLOps基础设施且仅限美国时区。",
+      "url": "https://jobicy.com/jobs/174387-senior-machine-learning-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2027-01-01T19:55:37+00:00",
+      "description": "📍 USA\nSeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry. SeatGeek is a technology innovator on a mission to disrupt the $300 billion ticketing industry. We have the product, vision, and team to make life better for performers, venues, and fans, and build a generational consumer brand in the process. All we’re missing is you. You will join a group that bridges the gap between research and production-ready ML systems. Your work will directly impact how millions of fans discover and purchase tickets, how we optimize pricing and inventory, how we personalize the SeatGeek experience, and how we prevent fraud across our marketplace. You will design and build ML infrastructure and services that operate at scale, turning complex algorithms into reliable, fast, and maintainable systems that drive business value. What you'll do Design, build, and deploy machine learning models and systems that operate reliably at scale in production Build and maintain ML infrastructure including feature stores, model serving platforms, and real-time inference pipelines Embed on a product engineering team and collaborate closely with data scientists, PMs ,and Software Engineers to translate research and experimental models into production-ready systems Solve complex technical challenges unique to the ticketing industry, including real-time pricing optimization, demand forecasting, and fraud detection Develop automated ML pipelines for training, validation, deployment, and monitoring using MLOps best practices Work across team and discipline boundaries to evangelize ML capabilities and build them into SeatGeek's core product offerings What you have Experience building and d…"
+    },
+    {
+      "id": "jobicy_174483",
+      "title": "Senior ML Engineer",
+      "company": "Quilter",
+      "score": 60,
+      "reason": "高级ML工程师做LLM微调与RL训练，与候选人深度学习+LLM经验较契合，但偏研究深度。",
+      "url": "https://jobicy.com/jobs/174483-senior-ml-engineer-2",
+      "source": "Jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "posted_at": "2027-01-02T02:41:27+00:00",
+      "description": "📍 USA\nAbout Quilter At Quilter, we are helping electrical engineers save time and accomplish more by automating the tedious and time-consuming task of designing printed circuit boards (PCBs). Our small team is composed of experts in electrical engineering, electromagnetic simulation, ML/AI, and high-performance computing (HPC). We are inventing and leveraging novel techniques to solve the decades-old problem of automating circuit board design where today hundreds of billions of dollars are spent. We have raised $25 million in Series B funding from some of the very best and are charging full-speed toward our goal. No matter where we come from, we're united by a common vision for the future and a core set of values we think will get us there: Curiosity Conviction Rigor We're looking for a Senior ML Engineer to join Quilter's Training Team and design the training runs for the language models that lay out circuit boards. The Role This is a senior-level position. You will own the technical decisions for the training runs you design, and you will mentor other engineers. We will consider a Staff-level appointment for candidates with the experience to support it. The Training Team trains the models behind Quilter's automated PCB design. This role covers the design of large-scale LLM fine-tuning and reinforcement learning runs on distributed GPU hardware: method, data, evaluation and budget. You'll bring research depth and industry experience in LLM training to a team with a strong background in ML, optimization and GPU computing. This is a fully distributed team. We expect engineers to work independently and to own their results. What You'll Do Design large LLM fine-tuning and reinforcement learning runs: the hypothesis, the training method, the base model, the budget and the stop cr…"
+    }
+  ]
+}
